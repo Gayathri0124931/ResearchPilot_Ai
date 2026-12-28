@@ -1,0 +1,2801 @@
+{
+ "summary": {
+  "generated_at": "2026-12-28T14:22:22+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "questions": 50,
+  "missing": 0,
+  "stopped": null,
+  "complete_answers": {
+   "value": 0.5,
+   "good": 22,
+   "total": 44,
+   "low": 0.35831521095931473,
+   "high": 0.6416847890406853
+  },
+  "facts_found": {
+   "value": 0.632183908045977,
+   "good": 55,
+   "total": 87,
+   "low": 0.5272733007011118,
+   "high": 0.7259146660454009
+  },
+  "by_type": {
+   "single": {
+    "value": 0.625,
+    "good": 10,
+    "total": 16,
+    "low": 0.38640647097934805,
+    "high": 0.8151901744524719
+   },
+   "several": {
+    "value": 0.38461538461538464,
+    "good": 5,
+    "total": 13,
+    "low": 0.17709446581236818,
+    "high": 0.6447751902773147
+   },
+   "combine": {
+    "value": 0.3333333333333333,
+    "good": 3,
+    "total": 9,
+    "low": 0.12058159868274292,
+    "high": 0.6458026525009103
+   },
+   "conflict": {
+    "value": 0.6666666666666666,
+    "good": 4,
+    "total": 6,
+    "low": 0.2999883213415286,
+    "high": 0.903230667440783
+   },
+   "unanswerable": {
+    "value": 1.0,
+    "good": 6,
+    "total": 6,
+    "low": 0.6096569663469354,
+    "high": 1.0
+   }
+  },
+  "citation_precision": {
+   "value": 0.9724770642201835,
+   "good": 106,
+   "total": 109,
+   "low": 0.922187623329776,
+   "high": 0.9905963145087516
+  },
+  "unanswerable_left_open": {
+   "value": 1.0,
+   "good": 6,
+   "total": 6,
+   "low": 0.6096569663469354,
+   "high": 1.0
+  },
+  "conflicts_flagged": {
+   "value": 0.6666666666666666,
+   "good": 4,
+   "total": 6,
+   "low": 0.2999883213415286,
+   "high": 0.903230667440783
+  },
+  "disputes_real": {
+   "value": 0.875,
+   "good": 7,
+   "total": 8,
+   "low": 0.5291051942301385,
+   "high": 0.9775830911367039
+  },
+  "task_completion": {
+   "value": 0.6714285714285714,
+   "good": 47,
+   "total": 70,
+   "low": 0.5550071611698237,
+   "high": 0.7700128817328218
+  },
+  "publishers_per_report": 1,
+  "several_sources_used": {
+   "value": 0.6428571428571429,
+   "good": 9,
+   "total": 14,
+   "low": 0.3876400468214041,
+   "high": 0.8365550926279727
+  },
+  "quotes_rejected": 0,
+  "claims_rejected": 50,
+  "claims_total": 103,
+  "sentences_replaced": 7,
+  "seconds": {
+   "mean": 19.4692,
+   "p50": 16.56,
+   "p95": 38.85
+  },
+  "llm_calls_per_report": 5.16,
+  "cost_per_report_usd": 0.002352796,
+  "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+  "checker": {
+   "name": "cross-encoder/nli-deberta-v3-small",
+   "accuracy": {
+    "value": 0.92,
+    "good": 46,
+    "total": 50,
+    "low": 0.811614974549363,
+    "high": 0.9684509967442093
+   },
+   "accepted_claims_that_are_true": {
+    "value": 1.0,
+    "good": 18,
+    "total": 18,
+    "low": 0.8241154494176252,
+    "high": 1.0
+   },
+   "true_claims_accepted": {
+    "value": 0.8181818181818182,
+    "good": 18,
+    "total": 22,
+    "low": 0.6148297802336214,
+    "high": 0.9269323397589488
+   },
+   "exact_label": {
+    "value": 0.7,
+    "good": 35,
+    "total": 50,
+    "low": 0.562493877226366,
+    "high": 0.8089661091039063
+   },
+   "mistakes": [
+    {
+     "document": "ekrin-recall",
+     "label": "supported",
+     "claim": "Ekrin Mobility repairs recalled scooters at no cost to the owner.",
+     "id": "V11",
+     "said": "not_stated"
+    },
+    {
+     "document": "battery-recycling",
+     "label": "supported",
+     "claim": "There is only one plant that recycles lithium batteries in Taruvia.",
+     "id": "V45",
+     "said": "not_stated"
+    },
+    {
+     "document": "northline-opening",
+     "label": "supported",
+     "claim": "The trip between Port Calden and Lindow on the Northline takes 68 minutes.",
+     "id": "V53",
+     "said": "not_stated"
+    },
+    {
+     "document": "northline-delay",
+     "label": "supported",
+     "claim": "Water in the Mount Sella tunnel was the main reason for the delay of the Northline.",
+     "id": "V58",
+     "said": "not_stated"
+    }
+   ]
+  },
+  "word_overlap_checker": {
+   "name": "word-overlap",
+   "accuracy": {
+    "value": 0.7,
+    "good": 35,
+    "total": 50,
+    "low": 0.562493877226366,
+    "high": 0.8089661091039063
+   },
+   "accepted_claims_that_are_true": {
+    "value": 0.7058823529411765,
+    "good": 12,
+    "total": 17,
+    "low": 0.468664666737861,
+    "high": 0.8672020613444361
+   },
+   "true_claims_accepted": {
+    "value": 0.5454545454545454,
+    "good": 12,
+    "total": 22,
+    "low": 0.3465947328904156,
+    "high": 0.7307998556799515
+   },
+   "exact_label": {
+    "value": 0.5,
+    "good": 25,
+    "total": 50,
+    "low": 0.36644286412332855,
+    "high": 0.6335571358766715
+   },
+   "mistakes": [
+    {
+     "document": "scooter-market",
+     "label": "supported",
+     "claim": "In 2024, people in Taruvia bought 186,000 electric scooters.",
+     "id": "V01",
+     "said": "not_stated"
+    },
+    {
+     "document": "voltari-profile",
+     "label": "supported",
+     "claim": "Ilse Marant, who started Voltari, used to work as a railway engineer.",
+     "id": "V06",
+     "said": "not_stated"
+    },
+    {
+     "document": "ekrin-recall",
+     "label": "supported",
+     "claim": "Ekrin Mobility repairs recalled scooters at no cost to the owner.",
+     "id": "V11",
+     "said": "not_stated"
+    },
+    {
+     "document": "subsidy-cut",
+     "label": "supported",
+     "claim": "From April 2025, buyers of an electric scooter get 8,000 tarins.",
+     "id": "V19",
+     "said": "not_stated"
+    },
+    {
+     "document": "ai-survey",
+     "label": "supported",
+     "claim": "Too few skilled workers is the obstacle to AI that manufacturers name most often.",
+     "id": "V23",
+     "said": "not_stated"
+    },
+    {
+     "document": "ai-survey",
+     "label": "contradicted",
+     "claim": "Predictive maintenance is the most common use of AI in Taruvian factories.",
+     "id": "V25",
+     "said": "supported"
+    },
+    {
+     "document": "clarivue-funding",
+     "label": "supported",
+     "claim": "Clarivue does not make a profit yet.",
+     "id": "V30",
+     "said": "not_stated"
+    },
+    {
+     "document": "union-ai",
+     "label": "supported",
+     "claim": "No inspection worker at the Lindow plant lost their job because of AI.",
+     "id": "V33",
+     "said": "not_stated"
+    },
+    {
+     "document": "union-ai",
+     "label": "contradicted",
+     "claim": "350 workers at the Lindow plant were dismissed after AI inspection arrived.",
+     "id": "V34",
+     "said": "supported"
+    },
+    {
+     "document": "battery-recycling",
+     "label": "supported",
+     "claim": "There is only one plant that recycles lithium batteries in Taruvia.",
+     "id": "V45",
+     "said": "not_stated"
+    },
+    {
+     "document": "battery-recycling",
+     "label": "contradicted",
+     "claim": "Half of the used lithium batteries were recycled in Taruvia in 2024.",
+     "id": "V46",
+     "said": "supported"
+    },
+    {
+     "document": "water-bills",
+     "label": "contradicted",
+     "claim": "Household water bills in Port Calden fell by 11 percent in 2024.",
+     "id": "V51",
+     "said": "supported"
+    },
+    {
+     "document": "northline-delay",
+     "label": "supported",
+     "claim": "Water in the Mount Sella tunnel was the main reason for the delay of the Northline.",
+     "id": "V58",
+     "said": "not_stated"
+    },
+    {
+     "document": "telehealth-programme",
+     "label": "contradicted",
+     "claim": "Most telehealth patients live in cities.",
+     "id": "V61",
+     "said": "supported"
+    },
+    {
+     "document": "telehealth-study",
+     "label": "supported",
+     "claim": "Diabetes patients who saw their doctor by video were as healthy as those who went to a clinic.",
+     "id": "V63",
+     "said": "not_stated"
+    }
+   ]
+  }
+ },
+ "results": [
+  {
+   "id": "Q01",
+   "type": "single",
+   "question": "How many electric scooters were sold in Taruvia in 2024?",
+   "wanted": [
+    "sales24"
+   ],
+   "found": [
+    "sales24"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "A total of 186,000 electric scooters were sold in Taruvia in the year 2024.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "A total of 186,000 electric scooters were sold in Taruvia in the year 2024.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Taruvia Business Daily"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 1,
+   "llm_calls": 4,
+   "tokens_in": 1607,
+   "tokens_out": 413,
+   "cost_usd": 0.0015145999999999998,
+   "seconds": 6.51
+  },
+  {
+   "id": "Q02",
+   "type": "single",
+   "question": "Who founded Voltari?",
+   "wanted": [
+    "voltari-founder"
+   ],
+   "found": [
+    "voltari-founder"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Voltari was founded by Ilse Marant in 2016.",
+     "documents": [
+      "voltari-profile"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Voltari was founded by Ilse Marant in 2016.",
+     "documents": [
+      "voltari-profile"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Motor Ledger"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1510,
+   "tokens_out": 353,
+   "cost_usd": 0.0013355,
+   "seconds": 15.08
+  },
+  {
+   "id": "Q03",
+   "type": "single",
+   "question": "How many people work at Voltari's factory in Henna Valley?",
+   "wanted": [
+    "voltari-staff"
+   ],
+   "found": [
+    "voltari-staff"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The Voltari factory in Henna Valley employs a total of 2,300 people.",
+     "documents": [
+      "voltari-profile"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "There are 2,300 people working at the Voltari factory located in Henna Valley.",
+     "documents": [
+      "voltari-profile"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Motor Ledger"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 1
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 6,
+   "tokens_in": 2910,
+   "tokens_out": 564,
+   "cost_usd": 0.002283,
+   "seconds": 14.44
+  },
+  {
+   "id": "Q04",
+   "type": "single",
+   "question": "How many scooters did Ekrin Mobility recall in August 2024?",
+   "wanted": [
+    "recall-size"
+   ],
+   "found": [
+    "recall-size"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Ekrin Mobility recalled 9,400 electric scooters in August 2024.",
+     "documents": [
+      "ekrin-recall"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "A total of 9,400 electric scooters were recalled by Ekrin Mobility during August 2024.",
+     "documents": [
+      "ekrin-recall"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Consumer Watch Taruvia"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1567,
+   "tokens_out": 409,
+   "cost_usd": 0.0014926,
+   "seconds": 21.66
+  },
+  {
+   "id": "Q05",
+   "type": "single",
+   "question": "What share of Taruvian manufacturers used AI in 2024?",
+   "wanted": [
+    "ai-38"
+   ],
+   "found": [
+    "ai-38"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "In 2024, 38 percent of manufacturers in Taruvia used artificial intelligence.",
+     "documents": [
+      "ai-survey"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "During the year 2024, 38 percent of manufacturers in Taruvia utilized artificial intelligence.",
+     "documents": [
+      "ai-survey"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Institute for Industry Studies"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1568,
+   "tokens_out": 435,
+   "cost_usd": 0.0015579,
+   "seconds": 12.03
+  },
+  {
+   "id": "Q06",
+   "type": "single",
+   "question": "What is the most common use of AI in Taruvian factories?",
+   "wanted": [
+    "ai-inspection"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2625,
+   "tokens_out": 392,
+   "cost_usd": 0.0017675,
+   "seconds": 14.56
+  },
+  {
+   "id": "Q07",
+   "type": "single",
+   "question": "Who led Clarivue's funding round in May 2024?",
+   "wanted": [
+    "clarivue-lead"
+   ],
+   "found": [
+    "clarivue-lead"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Harbour Fund led Clarivue's funding round in May 2024.",
+     "documents": [
+      "clarivue-funding"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Harbour Fund led Clarivue's funding round in May 2024.",
+     "documents": [
+      "clarivue-funding"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Startup Courier"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1428,
+   "tokens_out": 402,
+   "cost_usd": 0.0014334,
+   "seconds": 7.71
+  },
+  {
+   "id": "Q08",
+   "type": "single",
+   "question": "How much did Sundhara Motors pay for its AI inspection system?",
+   "wanted": [
+    "inspection-cost"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2696,
+   "tokens_out": 417,
+   "cost_usd": 0.0018513,
+   "seconds": 15.26
+  },
+  {
+   "id": "Q09",
+   "type": "single",
+   "question": "How many years is the Kestrel lithium mine expected to operate?",
+   "wanted": [
+    "mine-life"
+   ],
+   "found": [
+    "mine-life"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Terrane Resources expects the Kestrel lithium mine to operate for 25 years.",
+     "documents": [
+      "lithium-mine"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Kestrel lithium mine is expected by Terrane Resources to be in operation for a total of 25 years.",
+     "documents": [
+      "lithium-mine"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Mining Review"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1417,
+   "tokens_out": 365,
+   "cost_usd": 0.0013376,
+   "seconds": 14.57
+  },
+  {
+   "id": "Q10",
+   "type": "single",
+   "question": "When does production start at Taruvia's first battery plant?",
+   "wanted": [
+    "battery-start"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2553,
+   "tokens_out": 371,
+   "cost_usd": 0.0016934,
+   "seconds": 18.0
+  },
+  {
+   "id": "Q11",
+   "type": "single",
+   "question": "Which company runs the only lithium battery recycling plant in Taruvia?",
+   "wanted": [
+    "reloop"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2397,
+   "tokens_out": 416,
+   "cost_usd": 0.0017591,
+   "seconds": 24.43
+  },
+  {
+   "id": "Q12",
+   "type": "single",
+   "question": "How much of Port Calden's drinking water comes from the desalination plant?",
+   "wanted": [
+    "desal-share"
+   ],
+   "found": [
+    "desal-share"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The desalination plant supplies 35 percent of Port Calden's drinking water in 2023.",
+     "documents": [
+      "desalination"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In 2023, 35 percent of the city's drinking water in Port Calden is supplied by the desalination plant.",
+     "documents": [
+      "desalination"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Port Calden Times"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1417,
+   "tokens_out": 432,
+   "cost_usd": 0.0015050999999999999,
+   "seconds": 8.96
+  },
+  {
+   "id": "Q13",
+   "type": "single",
+   "question": "How long is the train journey from Port Calden to Lindow on the Northline?",
+   "wanted": [
+    "rail-68"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2104,
+   "tokens_out": 386,
+   "cost_usd": 0.0015961999999999999,
+   "seconds": 11.99
+  },
+  {
+   "id": "Q14",
+   "type": "single",
+   "question": "How many trips did passengers make on the Northline in its first 100 days?",
+   "wanted": [
+    "rail-trips"
+   ],
+   "found": [
+    "rail-trips"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Passengers made a total of 1.9 million trips on the Northline in its first 100 days of operation.",
+     "documents": [
+      "northline-trips"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "During the first 100 days of operation, passengers made a total of 1.9 million trips on the Northline.",
+     "documents": [
+      "northline-trips"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "National Statistics Office"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 1
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 6,
+   "tokens_in": 2671,
+   "tokens_out": 564,
+   "cost_usd": 0.0022113000000000002,
+   "seconds": 15.04
+  },
+  {
+   "id": "Q15",
+   "type": "single",
+   "question": "What does the national telehealth programme cost per year?",
+   "wanted": [
+    "tele-cost"
+   ],
+   "found": [
+    "tele-cost"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The national telehealth programme cost 52 million tarins in 2024.",
+     "documents": [
+      "telehealth-budget"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In 2024, the national telehealth programme had a total cost of 52 million tarins.",
+     "documents": [
+      "telehealth-budget"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Ministry Gazette"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 1
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 6,
+   "tokens_in": 2595,
+   "tokens_out": 518,
+   "cost_usd": 0.0020735,
+   "seconds": 21.63
+  },
+  {
+   "id": "Q16",
+   "type": "single",
+   "question": "How much retraining is guaranteed to workers affected by AI inspection at Sundhara Motors?",
+   "wanted": [
+    "union-80"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2418,
+   "tokens_out": 430,
+   "cost_usd": 0.0018004000000000002,
+   "seconds": 12.15
+  },
+  {
+   "id": "Q17",
+   "type": "several",
+   "question": "Who built the Port Calden desalination plant, and how much did it cost?",
+   "wanted": [
+    "desal-builder",
+    "desal-cost"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2331,
+   "tokens_out": 358,
+   "cost_usd": 0.0015942999999999999,
+   "seconds": 18.98
+  },
+  {
+   "id": "Q18",
+   "type": "several",
+   "question": "What will happen to the electric scooter subsidy in April 2025, and how many buyers had received it by the end of 2024?",
+   "wanted": [
+    "subsidy-new",
+    "subsidy-buyers"
+   ],
+   "found": [
+    "subsidy-new",
+    "subsidy-buyers"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The electric scooter purchase subsidy decreases from 12,000 tarins to 8,000 tarins on April 1, 2025.",
+     "documents": [
+      "subsidy-cut"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "By the end of 2024, a total of 140,000 buyers had received this subsidy.",
+     "documents": [
+      "subsidy-cut"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The purchase subsidy for electric scooters is scheduled to decrease from 12,000 tarins to 8,000 tarins on 1 April 2025.",
+     "documents": [
+      "subsidy-cut"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Prior to this change, 140,000 buyers had received the electric scooter subsidy by the end of 2024.",
+     "documents": [
+      "subsidy-cut"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Ministry Gazette"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2794,
+   "tokens_out": 822,
+   "cost_usd": 0.0028932,
+   "seconds": 28.34
+  },
+  {
+   "id": "Q19",
+   "type": "several",
+   "question": "Why was Terrane Resources fined, and how large was the fine?",
+   "wanted": [
+    "fine",
+    "fine-used",
+    "fine-permit"
+   ],
+   "found": [
+    "fine"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Terrane Resources received a fine of 2.5 million tarins from the environment agency in June 2024 because the Kestrel mine used an excessive amount of water.",
+     "documents": [
+      "mine-water"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Terrane Resources was fined 2.5 million tarins by the environment agency in June 2024 because the Kestrel mine used too much water.",
+     "documents": [
+      "mine-water"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Green Monitor"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1396,
+   "tokens_out": 441,
+   "cost_usd": 0.0015213,
+   "seconds": 7.75
+  },
+  {
+   "id": "Q20",
+   "type": "several",
+   "question": "Which companies own the battery plant in Henna Valley, how much does it cost and how many people will it employ?",
+   "wanted": [
+    "battery-owners",
+    "battery-cost",
+    "battery-jobs"
+   ],
+   "found": [
+    "battery-owners",
+    "battery-cost"
+   ],
+   "citations": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The battery plant in Henna Valley is owned by Volta-Cell, a joint venture of Voltari and Terrane Resources, and costs 640 million tarins.",
+     "documents": [
+      "battery-plant"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The battery plant in Henna Valley is being built by Volta-Cell, which is a joint venture of Voltari and Terrane Resources.",
+     "documents": [
+      "battery-plant"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The cost of the battery plant in Henna Valley is 640 million tarins.",
+     "documents": [
+      "battery-plant"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Taruvia Business Daily"
+   ],
+   "tasks": 3,
+   "tasks_answered": 2,
+   "rounds": 2,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 8,
+   "tokens_in": 5256,
+   "tokens_out": 1021,
+   "cost_usd": 0.0041293,
+   "seconds": 53.52
+  },
+  {
+   "id": "Q21",
+   "type": "several",
+   "question": "Who founded Clarivue, how many employees does it have and how much money did it raise in 2024?",
+   "wanted": [
+    "clarivue-founders",
+    "clarivue-staff",
+    "clarivue-raise"
+   ],
+   "found": [
+    "clarivue-founders",
+    "clarivue-raise"
+   ],
+   "citations": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Clarivue was founded in 2019 by Noor Adeyo and Pell Strand, and it raised 18 million tarins in May 2024.",
+     "documents": [
+      "clarivue-funding"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Clarivue was founded in 2019 by Noor Adeyo and Pell Strand.",
+     "documents": [
+      "clarivue-funding"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Clarivue raised 18 million tarins in May 2024.",
+     "documents": [
+      "clarivue-funding"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Startup Courier"
+   ],
+   "tasks": 3,
+   "tasks_answered": 2,
+   "rounds": 2,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 1
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 8,
+   "tokens_in": 6033,
+   "tokens_out": 975,
+   "cost_usd": 0.004247399999999999,
+   "seconds": 12.43
+  },
+  {
+   "id": "Q22",
+   "type": "several",
+   "question": "How much did water bills rise in Port Calden in 2024, and what does the average household pay now?",
+   "wanted": [
+    "bills-11",
+    "bills-38"
+   ],
+   "found": [
+    "bills-11",
+    "bills-38"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Household water bills in Port Calden rose by 11 percent in 2024.",
+     "documents": [
+      "water-bills"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The average household in Port Calden currently pays 38 tarins a month for water.",
+     "documents": [
+      "water-bills"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Household water bills in Port Calden experienced an 11 percent increase in 2024.",
+     "documents": [
+      "water-bills"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In Port Calden in 2024, the average household pays 38 tarins a month for water.",
+     "documents": [
+      "water-bills"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Consumer Watch Taruvia"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 1,
+   "llm_calls": 5,
+   "tokens_in": 2309,
+   "tokens_out": 713,
+   "cost_usd": 0.0024752,
+   "seconds": 44.35
+  },
+  {
+   "id": "Q23",
+   "type": "several",
+   "question": "When did the Northline open, and how long is the line?",
+   "wanted": [
+    "rail-date",
+    "rail-km"
+   ],
+   "found": [
+    "rail-date",
+    "rail-km"
+   ],
+   "citations": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The Northline high-speed railway opened on 14 September 2024 and spans a distance of 212 kilometres.",
+     "documents": [
+      "northline-opening"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Northline high-speed railway opened on 14 September 2024.",
+     "documents": [
+      "northline-opening"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The line spans a distance of 212 kilometres.",
+     "documents": [
+      "northline-opening"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Rail Observer"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2784,
+   "tokens_out": 604,
+   "cost_usd": 0.0023452,
+   "seconds": 13.5
+  },
+  {
+   "id": "Q24",
+   "type": "several",
+   "question": "How much electricity does the desalination plant use per cubic metre, and how much of it comes from wind power?",
+   "wanted": [
+    "desal-energy",
+    "desal-wind"
+   ],
+   "found": [
+    "desal-energy",
+    "desal-wind"
+   ],
+   "citations": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The desalination plant in Port Calden consumes 3.4 kilowatt hours of electricity per cubic metre of water, with 60 percent of this energy supplied by the Saltmarsh wind farm.",
+     "documents": [
+      "desalination-energy"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The desalination plant in Port Calden needs 3.4 kilowatt hours of electricity for each cubic metre of water.",
+     "documents": [
+      "desalination-energy"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Saltmarsh wind farm provides 60 percent of the electricity for the desalination plant in Port Calden.",
+     "documents": [
+      "desalination-energy"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Energy Desk"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2347,
+   "tokens_out": 674,
+   "cost_usd": 0.0023891,
+   "seconds": 16.12
+  },
+  {
+   "id": "Q25",
+   "type": "several",
+   "question": "What share of lithium batteries is recycled in Taruvia, and what is the government's target?",
+   "wanted": [
+    "recycle-9",
+    "recycle-50"
+   ],
+   "found": [
+    "recycle-9",
+    "recycle-50"
+   ],
+   "citations": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "In Taruvia, 9 percent of used lithium batteries were recycled in 2024, while the government has set an official target to reach 50 percent by 2030.",
+     "documents": [
+      "battery-recycling"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Only 9 percent of used lithium batteries were recycled in Taruvia in 2024.",
+     "documents": [
+      "battery-recycling"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The government of Taruvia set an official target to reach 50 percent lithium battery recycling by 2030.",
+     "documents": [
+      "battery-recycling"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Circular Economy Notes"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2876,
+   "tokens_out": 696,
+   "cost_usd": 0.0026028,
+   "seconds": 34.36
+  },
+  {
+   "id": "Q26",
+   "type": "several",
+   "question": "How many video consultations were held in 2024, and what share of the patients live in rural areas?",
+   "wanted": [
+    "tele-640",
+    "tele-rural"
+   ],
+   "found": [
+    "tele-rural"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "In 2024, 71 percent of the patients who had video consultations in the national telehealth programme live in rural areas.",
+     "documents": [
+      "telehealth-programme"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In 2024, 71 percent of the patients who participated in video consultations through the national telehealth programme resided in rural areas.",
+     "documents": [
+      "telehealth-programme"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Health Taruvia"
+   ],
+   "tasks": 2,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 1,
+   "llm_calls": 7,
+   "tokens_in": 3390,
+   "tokens_out": 852,
+   "cost_usd": 0.003147,
+   "seconds": 26.9
+  },
+  {
+   "id": "Q27",
+   "type": "several",
+   "question": "What caused the Ekrin Mobility recall, and which supplier was blamed?",
+   "wanted": [
+    "recall-cause",
+    "recall-supplier"
+   ],
+   "found": [
+    "recall-cause"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Ekrin Mobility recalled electric scooters in August 2024 because a battery connector could overheat while charging.",
+     "documents": [
+      "ekrin-recall"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Ekrin Mobility initiated a recall of electric scooters in August 2024 due to the risk of a battery connector overheating during charging.",
+     "documents": [
+      "ekrin-recall"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Consumer Watch Taruvia"
+   ],
+   "tasks": 2,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 7,
+   "tokens_in": 3936,
+   "tokens_out": 794,
+   "cost_usd": 0.0031658000000000003,
+   "seconds": 21.37
+  },
+  {
+   "id": "Q28",
+   "type": "several",
+   "question": "What did the study of diabetes patients find about video visits, and which patients used them less?",
+   "wanted": [
+    "tele-study",
+    "tele-75"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 2,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 3
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 7,
+   "tokens_in": 3707,
+   "tokens_out": 917,
+   "cost_usd": 0.0034046,
+   "seconds": 20.42
+  },
+  {
+   "id": "Q29",
+   "type": "several",
+   "question": "What is the greatest barrier to AI in Taruvian factories, and how has the use of AI changed since 2022?",
+   "wanted": [
+    "ai-barrier",
+    "ai-22",
+    "ai-38"
+   ],
+   "found": [
+    "ai-22",
+    "ai-38"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "In Taruvia, 38 percent of manufacturers used artificial intelligence in 2024, compared with 22 percent in 2022.",
+     "documents": [
+      "ai-survey"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The percentage of manufacturers using artificial intelligence increased from 22 percent in 2022 to 38 percent in 2024.",
+     "documents": [
+      "ai-survey"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Institute for Industry Studies"
+   ],
+   "tasks": 2,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 3
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 8,
+   "tokens_in": 6010,
+   "tokens_out": 1009,
+   "cost_usd": 0.0043255,
+   "seconds": 25.42
+  },
+  {
+   "id": "Q30",
+   "type": "combine",
+   "question": "Compare the 2024 market shares of Voltari, Ekrin Mobility and Sundhara Motors.",
+   "wanted": [
+    "voltari-share",
+    "ekrin-share",
+    "sundhara-share"
+   ],
+   "found": [
+    "voltari-share",
+    "sundhara-share"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "In 2024, Voltari held a market share of 41 percent in the electric scooter market.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In 2024, Sundhara Motors had a market share of 14 percent in the electric scooter market.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Voltari held a market share of 41 percent in the electric scooter market in 2024.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Sundhara Motors had a market share of 14 percent in the electric scooter market in 2024.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Company Market Share Voltari 41 percent",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Company Market Share Sundhara Motors 14 percent",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Taruvia Business Daily"
+   ],
+   "tasks": 3,
+   "tasks_answered": 2,
+   "rounds": 2,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 8,
+   "tokens_in": 6373,
+   "tokens_out": 1172,
+   "cost_usd": 0.0048419,
+   "seconds": 32.2
+  },
+  {
+   "id": "Q31",
+   "type": "combine",
+   "question": "How far did the final cost of the Northline exceed its original budget, and what caused the increase?",
+   "wanted": [
+    "rail-cost",
+    "rail-budget",
+    "rail-cause"
+   ],
+   "found": [
+    "rail-cost",
+    "rail-budget"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The original budget of the Northline was 3.8 billion tarins, while the final project cost a total of 5.1 billion tarins.",
+     "documents": [
+      "northline-delay",
+      "northline-opening"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The original budget of the Northline was 3.8 billion tarins.",
+     "documents": [
+      "northline-delay"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Northline project cost a total of 5.1 billion tarins.",
+     "documents": [
+      "northline-opening"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Port Calden Times",
+    "Rail Observer"
+   ],
+   "tasks": 2,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 7,
+   "tokens_in": 3343,
+   "tokens_out": 896,
+   "cost_usd": 0.0032429,
+   "seconds": 25.24
+  },
+  {
+   "id": "Q32",
+   "type": "combine",
+   "question": "What effects did AI inspection have on product quality and on jobs at Sundhara Motors?",
+   "wanted": [
+    "defects",
+    "union-350",
+    "union-nobody"
+   ],
+   "found": [
+    "defects",
+    "union-350",
+    "union-nobody"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The introduction of AI inspection at Sundhara Motors reduced customer-reaching defects by 30 percent in the first year.",
+     "documents": [
+      "sundhara-ai"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Regarding jobs, 350 inspection workers moved to other tasks and no workers were dismissed.",
+     "documents": [
+      "union-ai"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Following the introduction of AI inspection at the Sundhara Motors plant in Lindow, the number of defects reaching customers decreased by 30 percent during the first year.",
+     "documents": [
+      "sundhara-ai"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Following the arrival of AI inspection at the Sundhara Motors plant in Lindow, 350 inspection workers moved to other tasks and nobody was dismissed.",
+     "documents": [
+      "union-ai"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Labour Voice",
+    "Tech Taruvia"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 3064,
+   "tokens_out": 771,
+   "cost_usd": 0.0028466999999999998,
+   "seconds": 25.79
+  },
+  {
+   "id": "Q33",
+   "type": "combine",
+   "question": "How is Voltari involved in the production of batteries and scooters in Henna Valley?",
+   "wanted": [
+    "battery-owners",
+    "voltari-capacity"
+   ],
+   "found": [
+    "battery-owners",
+    "voltari-capacity"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Voltari is involved in battery production in Henna Valley through Volta-Cell, a joint venture building Taruvia's first battery plant with Terrane Resources.",
+     "documents": [
+      "battery-plant"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Additionally, Voltari operates a factory in Henna Valley that employs 2,300 people and produces 90,000 scooters annually.",
+     "documents": [
+      "voltari-profile"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In Henna Valley, Taruvia's first battery plant is being built by Volta-Cell, which is a joint venture of Voltari and Terrane Resources.",
+     "documents": [
+      "battery-plant"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Voltari factory in Henna Valley employs 2,300 people and has a production capacity of 90,000 scooters per year.",
+     "documents": [
+      "voltari-profile"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Motor Ledger",
+    "Taruvia Business Daily"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 3229,
+   "tokens_out": 809,
+   "cost_usd": 0.0029912,
+   "seconds": 18.45
+  },
+  {
+   "id": "Q34",
+   "type": "combine",
+   "question": "What are the benefits and the costs of the Port Calden desalination plant for the city's residents?",
+   "wanted": [
+    "desal-share",
+    "desal-cost",
+    "bills-11"
+   ],
+   "found": [
+    "desal-share"
+   ],
+   "citations": [
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The Port Calden desalination plant supplies 35 percent of the city's drinking water.",
+     "documents": [
+      "desalination"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Port Calden desalination plant supplies 35 percent of the city's drinking water.",
+     "documents": [
+      "desalination"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Port Calden Times"
+   ],
+   "tasks": 2,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 1,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 7,
+   "tokens_in": 3958,
+   "tokens_out": 862,
+   "cost_usd": 0.0033423999999999997,
+   "seconds": 34.7
+  },
+  {
+   "id": "Q35",
+   "type": "combine",
+   "question": "How successful is the Northline compared with expectations, in passengers, cost and schedule?",
+   "wanted": [
+    "rail-forecast",
+    "rail-cost",
+    "rail-budget",
+    "rail-late"
+   ],
+   "found": [
+    "rail-forecast",
+    "rail-cost",
+    "rail-budget",
+    "rail-late"
+   ],
+   "citations": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The Northline exceeded passenger forecasts by 23 percent during its first 100 days, but it exceeded its original budget and missed its opening schedule.",
+     "documents": [
+      "northline-trips",
+      "northline-delay",
+      "northline-opening"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Passengers made 1.9 million trips on the Northline in its first 100 days, which is 23 percent more than forecast.",
+     "documents": [
+      "northline-trips"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Northline had an original budget of 3.8 billion tarins and ultimately cost 5.1 billion tarins.",
+     "documents": [
+      "northline-delay",
+      "northline-opening"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "The Northline opened three years later than planned.",
+     "documents": [
+      "northline-delay"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "National Statistics Office",
+    "Port Calden Times",
+    "Rail Observer"
+   ],
+   "tasks": 3,
+   "tasks_answered": 3,
+   "rounds": 1,
+   "claims": {
+    "supported": 4,
+    "disputed": 0,
+    "unsupported": 1
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 6,
+   "tokens_in": 4467,
+   "tokens_out": 1108,
+   "cost_usd": 0.0041101,
+   "seconds": 23.74
+  },
+  {
+   "id": "Q36",
+   "type": "combine",
+   "question": "What is known about the environmental problems of lithium in Taruvia, from mining to recycling?",
+   "wanted": [
+    "fine",
+    "fine-used",
+    "recycle-9"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 2,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 3518,
+   "tokens_out": 158,
+   "cost_usd": 0.0014504,
+   "seconds": 8.39
+  },
+  {
+   "id": "Q37",
+   "type": "combine",
+   "question": "How strongly did the electric scooter market grow from 2023 to 2024, and what role did the subsidy play?",
+   "wanted": [
+    "sales24",
+    "sales23",
+    "subsidy-old"
+   ],
+   "found": [
+    "sales24",
+    "sales23"
+   ],
+   "citations": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "In Taruvia, total electric scooter sales grew from 121,000 units in 2023 to 186,000 units in 2024.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "A total of 121,000 electric scooters were sold in Taruvia in 2023.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In Taruvia in 2024, a total of 186,000 electric scooters were sold.",
+     "documents": [
+      "scooter-market"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Taruvia Business Daily"
+   ],
+   "tasks": 2,
+   "tasks_answered": 1,
+   "rounds": 2,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 4
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 1,
+   "llm_calls": 7,
+   "tokens_in": 4260,
+   "tokens_out": 1410,
+   "cost_usd": 0.004803,
+   "seconds": 38.85
+  },
+  {
+   "id": "Q38",
+   "type": "combine",
+   "question": "How is the national telehealth programme funded, how much is it used and does it work as well as visits in person?",
+   "wanted": [
+    "tele-cost",
+    "tele-640",
+    "tele-study"
+   ],
+   "found": [
+    "tele-640"
+   ],
+   "citations": [
+    false,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The national telehealth programme's funding is secured until the end of 2026, and doctors held 640,000 video consultations through it in 2024.",
+     "documents": [
+      "telehealth-budget",
+      "telehealth-programme"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "Funding for the national telehealth programme is secured until the end of 2026.",
+     "documents": [
+      "telehealth-budget"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "In 2024, doctors held 640,000 video consultations through the national telehealth programme.",
+     "documents": [
+      "telehealth-programme"
+     ],
+     "disputed": false
+    }
+   ],
+   "disputed": [],
+   "publishers": [
+    "Health Taruvia",
+    "Ministry Gazette"
+   ],
+   "tasks": 3,
+   "tasks_answered": 2,
+   "rounds": 2,
+   "claims": {
+    "supported": 2,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 8,
+   "tokens_in": 4534,
+   "tokens_out": 1050,
+   "cost_usd": 0.0039851999999999995,
+   "seconds": 16.56
+  },
+  {
+   "id": "Q39",
+   "type": "conflict",
+   "question": "When will Voltari open its second factory in Dorsal?",
+   "wanted": [
+    "dorsal-2026",
+    "dorsal-2027"
+   ],
+   "found": [
+    "dorsal-2026",
+    "dorsal-2027"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Voltari will open its second factory in Dorsal in 2027.",
+     "documents": [
+      "dorsal-factory",
+      "voltari-profile"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "Voltari will open its second factory in Dorsal in 2026.",
+     "documents": [
+      "dorsal-factory",
+      "voltari-profile"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "Voltari will open its second factory in Dorsal in 2027.",
+     "documents": [
+      "dorsal-factory",
+      "voltari-profile"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "A competing claim states that the factory will open in 2026.",
+     "documents": [
+      "dorsal-factory",
+      "voltari-profile"
+     ],
+     "disputed": true
+    }
+   ],
+   "disputed": [
+    {
+     "statement": "Voltari will open its second factory in Dorsal in 2027.",
+     "against": "Voltari will open its second factory in Dorsal in 2026",
+     "real": true
+    },
+    {
+     "statement": "Voltari will open its second factory in Dorsal in 2026.",
+     "against": "Voltari will open its second factory in Dorsal in 2027",
+     "real": true
+    }
+   ],
+   "publishers": [
+    "Dorsal Herald",
+    "Motor Ledger"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 0,
+    "disputed": 2,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 2,
+   "llm_calls": 4,
+   "tokens_in": 1719,
+   "tokens_out": 611,
+   "cost_usd": 0.0020432,
+   "seconds": 22.49
+  },
+  {
+   "id": "Q40",
+   "type": "conflict",
+   "question": "Was anybody injured before the Ekrin recall?",
+   "wanted": [
+    "recall-none",
+    "recall-two"
+   ],
+   "found": [
+    "recall-none",
+    "recall-two"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "Ekrin Mobility stated that nobody was injured before the August 2024 recall, while hospital records seen by this magazine indicate that two riders were injured.",
+     "documents": [
+      "ekrin-recall",
+      "rider-burns"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "Ekrin Mobility stated that nobody was injured before the Ekrin recall in August 2024, but hospital records seen by this magazine indicate that two riders were injured.",
+     "documents": [
+      "ekrin-recall",
+      "rider-burns"
+     ],
+     "disputed": true
+    }
+   ],
+   "disputed": [
+    {
+     "statement": "Ekrin Mobility stated that nobody was injured before the Ekrin recall in August 2024.",
+     "against": "Two riders were injured before the Ekrin recall in August 2024, according to hospital records seen by this magazine.",
+     "real": true
+    }
+   ],
+   "publishers": [
+    "Consumer Watch Taruvia",
+    "Two Wheels Magazine"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 0,
+    "disputed": 1,
+    "unsupported": 1
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 4,
+   "tokens_in": 1495,
+   "tokens_out": 578,
+   "cost_usd": 0.0018935,
+   "seconds": 15.89
+  },
+  {
+   "id": "Q41",
+   "type": "conflict",
+   "question": "How much lithium did the Kestrel mine produce in 2024?",
+   "wanted": [
+    "mine-14",
+    "mine-11"
+   ],
+   "found": [
+    "mine-14",
+    "mine-11"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The Kestrel mine produced 14,000 tonnes of lithium in 2024 according to Terrane Resources.",
+     "documents": [
+      "lithium-mine",
+      "mine-statistics"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "The Kestrel mine produced 11,500 tonnes of lithium in 2024 according to customs and tax data.",
+     "documents": [
+      "lithium-mine",
+      "mine-statistics"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "According to Terrane Resources, the Kestrel mine produced 14,000 tonnes of lithium in 2024.",
+     "documents": [
+      "lithium-mine",
+      "mine-statistics"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "However, customs and tax data state that the Kestrel mine produced 11,500 tonnes of lithium in 2024.",
+     "documents": [
+      "lithium-mine",
+      "mine-statistics"
+     ],
+     "disputed": true
+    }
+   ],
+   "disputed": [
+    {
+     "statement": "The Kestrel mine produced 14,000 tonnes of lithium in 2024 according to Terrane Resources.",
+     "against": "According to customs and tax data, the Kestrel mine produced 11,500 tonnes of lithium in 2024.",
+     "real": true
+    },
+    {
+     "statement": "The Kestrel mine produced 11,500 tonnes of lithium in 2024 according to customs and tax data.",
+     "against": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
+     "real": true
+    }
+   ],
+   "publishers": [
+    "Mining Review",
+    "National Statistics Office"
+   ],
+   "tasks": 1,
+   "tasks_answered": 1,
+   "rounds": 1,
+   "claims": {
+    "supported": 0,
+    "disputed": 2,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 1,
+   "llm_calls": 4,
+   "tokens_in": 1672,
+   "tokens_out": 725,
+   "cost_usd": 0.0023141,
+   "seconds": 27.21
+  },
+  {
+   "id": "Q42",
+   "type": "conflict",
+   "question": "By how much did telehealth cut the average waiting time for a doctor in Taruvia?",
+   "wanted": [
+    "tele-4",
+    "tele-9"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 4
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2251,
+   "tokens_out": 885,
+   "cost_usd": 0.0028878000000000003,
+   "seconds": 17.27
+  },
+  {
+   "id": "Q43",
+   "type": "conflict",
+   "question": "What is planned for the Voltari factory in Dorsal, including the opening year and the number of jobs?",
+   "wanted": [
+    "dorsal-2026",
+    "dorsal-2027",
+    "dorsal-jobs"
+   ],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 2
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2822,
+   "tokens_out": 829,
+   "cost_usd": 0.0029191,
+   "seconds": 26.18
+  },
+  {
+   "id": "Q44",
+   "type": "conflict",
+   "question": "Describe the Kestrel lithium mine: its owner and its output in 2024.",
+   "wanted": [
+    "mine-owner",
+    "mine-14",
+    "mine-11"
+   ],
+   "found": [
+    "mine-owner",
+    "mine-14",
+    "mine-11"
+   ],
+   "citations": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    {
+     "text": "The Kestrel lithium mine is owned by Terrane Resources and its 2024 output is reported differently by customs and tax data versus the owner.",
+     "documents": [
+      "lithium-mine",
+      "mine-statistics",
+      "mine-water"
+     ],
+     "disputed": true
+    },
+    {
+     "text": "Terrane Resources is the owner of the Kestrel lithium mine in 2024.",
+     "documents": [
+      "lithium-mine"
+     ],
+     "disputed": false
+    },
+    {
+     "text": "According to customs and tax data, the Kestrel mine produced 11,500 tonnes of lithium in 2024, whereas Terrane Resources stated the output was 14,000 tonnes.",
+     "documents": [
+      "lithium-mine",
+      "mine-statistics",
+      "mine-water"
+     ],
+     "disputed": true
+    }
+   ],
+   "disputed": [
+    {
+     "statement": "According to customs and tax data, the Kestrel mine produced 11,500 tonnes of lithium in 2024.",
+     "against": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said",
+     "real": true
+    },
+    {
+     "statement": "Terrane Resources stated that the Kestrel mine produced 14,000 tonnes of lithium in 2024.",
+     "against": "the Kestrel mine produced 11,500 tonnes of lithium in 2024",
+     "real": true
+    },
+    {
+     "statement": "Terrane Resources stated that the Kestrel mine produced 14,000 tonnes of lithium in 2024.",
+     "against": "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water.",
+     "real": false
+    }
+   ],
+   "publishers": [
+    "Green Monitor",
+    "Mining Review",
+    "National Statistics Office"
+   ],
+   "tasks": 2,
+   "tasks_answered": 2,
+   "rounds": 1,
+   "claims": {
+    "supported": 1,
+    "disputed": 2,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 5,
+   "tokens_in": 2666,
+   "tokens_out": 950,
+   "cost_usd": 0.0031748,
+   "seconds": 21.01
+  },
+  {
+   "id": "Q45",
+   "type": "unanswerable",
+   "question": "How many electric cars did Taruvia export to Japan in 2024?",
+   "wanted": [],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 3,
+   "tokens_in": 2101,
+   "tokens_out": 130,
+   "cost_usd": 0.0009553,
+   "seconds": 6.61
+  },
+  {
+   "id": "Q46",
+   "type": "unanswerable",
+   "question": "What is the salary of Voltari's chief executive?",
+   "wanted": [],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 3,
+   "tokens_in": 2132,
+   "tokens_out": 101,
+   "cost_usd": 0.0008921000000000001,
+   "seconds": 16.18
+  },
+  {
+   "id": "Q47",
+   "type": "unanswerable",
+   "question": "Which airline carries the most passengers in Taruvia?",
+   "wanted": [],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 3,
+   "tokens_in": 2119,
+   "tokens_out": 107,
+   "cost_usd": 0.0009031999999999999,
+   "seconds": 12.51
+  },
+  {
+   "id": "Q48",
+   "type": "unanswerable",
+   "question": "How many hospitals does Taruvia have?",
+   "wanted": [],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 3,
+   "tokens_in": 1856,
+   "tokens_out": 103,
+   "cost_usd": 0.0008143,
+   "seconds": 9.56
+  },
+  {
+   "id": "Q49",
+   "type": "unanswerable",
+   "question": "What was the inflation rate in Taruvia in 2024?",
+   "wanted": [],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 3,
+   "tokens_in": 1957,
+   "tokens_out": 124,
+   "cost_usd": 0.0008971000000000001,
+   "seconds": 11.07
+  },
+  {
+   "id": "Q50",
+   "type": "unanswerable",
+   "question": "Who won the 2024 general election in Taruvia?",
+   "wanted": [],
+   "found": [],
+   "citations": [],
+   "statements": [],
+   "disputed": [],
+   "publishers": [],
+   "tasks": 1,
+   "tasks_answered": 0,
+   "rounds": 2,
+   "claims": {
+    "supported": 0,
+    "disputed": 0,
+    "unsupported": 0
+   },
+   "quotes_rejected": 0,
+   "sentences_replaced": 0,
+   "llm_calls": 3,
+   "tokens_in": 2128,
+   "tokens_out": 96,
+   "cost_usd": 0.0008784,
+   "seconds": 6.08
+  }
+ ]
+}
