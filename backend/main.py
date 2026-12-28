@@ -143,7 +143,7 @@ def download(run_id: str, db: DB) -> Response:
 
 @app.get("/benchmarks")
 def benchmarks() -> list[dict[str, Any]]:
-    files = sorted((ROOT / "reports").glob("*.json"))
+    files = sorted(f for f in (ROOT / "reports").glob("*.json") if not f.stem.endswith("-dev"))
     return [{"name": f.stem, **json.loads(f.read_text("utf-8"))["summary"]} for f in files]
 
 

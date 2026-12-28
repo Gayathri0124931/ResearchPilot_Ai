@@ -158,7 +158,7 @@ export function ReportView({ run, outcome }: { run: Run; outcome: Outcome }) {
           ))}
         </ol>
         <p className="hint">
-          {report.references.length > 0 && "Select a number in the text to see the words it rests on. "}
+          {report.references.length > 0 && "Select a number in the text to see the quotes used from that source. "}
           {outcome.sources.length} sources read in {outcome.seconds.toFixed(0)} s by {outcome.model}
           {outcome.cost_usd !== null && outcome.cost_usd > 0 && `, about $${outcome.cost_usd.toFixed(3)} at list prices`}.
         </p>

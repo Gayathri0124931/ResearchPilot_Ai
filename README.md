@@ -82,7 +82,33 @@ To put it online, see [docs/DEPLOY_AWS.md](docs/DEPLOY_AWS.md).
 
 ## Benchmark
 
-<!-- RESULTS -->
+50 questions over a fixed collection of 25 articles about an invented country, so every right answer is known and no model can answer from memory. These are the results of the **extractive baseline**, which copies the closest sentences and is not a language model. Gemini has not been measured yet, and neither has live web search.
+
+| Metric | Baseline |
+|---|---|
+| Questions answered completely | 56.8% (25 of 44, 95% CI 42 to 70%) |
+| Required facts found | 70.1% (61 of 87) |
+| Citation precision | 100% (95 of 95) |
+| Conflicts between sources pointed out | 4 of 6 |
+| Reported conflicts that are real | 9 of 9 |
+| Unanswerable questions left open | 1 of 6 |
+| Research tasks completed | 90.0% (54 of 60) |
+| Publishers cited per report | 2.3 |
+| Seconds per report | 1.4 |
+
+The fact checker on 50 hand-labelled claims:
+
+| Checker | Accuracy | Accepted claims that are true |
+|---|---|---|
+| Word overlap | 70% | 71% (12 of 17) |
+| **NLI model (used here)** | **92%** | **100% (18 of 18)** |
+
+What the results say:
+
+- **The NLI model earns its place.** Comparing words accepts wrong claims that use the right words, such as "High cost is the greatest barrier". On these 50 claims, the NLI model accepted no wrong claim, but it dropped 4 of 22 true ones.
+- **Copying sentences is not research.** The baseline cites correctly, because it only copies. It answers a third of the questions that combine several articles, and it answers 5 of 6 questions that have no answer. This is where a language model should help.
+
+The full report, with every mistake, is in [reports/](reports/).
 
 Run it yourself:
 
