@@ -12,7 +12,7 @@ from functools import lru_cache
 from typing import Literal, NamedTuple, Protocol
 
 from backend.config import get_settings
-from backend.tools.text import STOP_WORDS, content_words, numbers, windows
+from backend.tools.text import STOP_WORDS, content_words, numbers, sentences, windows
 
 log = logging.getLogger(__name__)
 _NEGATION = re.compile(r"\b(?:not|no|never|none|without|neither|nor|cannot|denied|denies|\w+n't)\b", re.I)
@@ -37,6 +37,12 @@ class Verifier(Protocol):
 def _overlap(claim: str, text: str) -> float:
     wanted = content_words(claim)
     return len(wanted & content_words(text)) / len(wanted) if wanted else 0.0
+
+
+def _is_single(window: str) -> bool:
+    """A conflict must lie in one sentence. Two sentences share words with almost any claim
+    on the same topic, and NLI models then see contradictions where there are none."""
+    return len(sentences(window)) == 1
 
 
 def _comparable(claim: str, window: str) -> bool:
@@ -105,7 +111,7 @@ class NeuralVerifier:
             (
                 (w, float(s[self.contradiction]))
                 for w, s in scored
-                if _overlap(claim, w) >= 0.5 and _comparable(claim, w)
+                if _is_single(w) and _overlap(claim, w) >= 0.5 and _comparable(claim, w)
             ),
             key=lambda x: x[1],
             default=("", 0.0),
@@ -135,7 +141,7 @@ class SimpleVerifier:
             if same_sense and figures <= numbers(window):
                 return Judgement("supports", overlap, window)
             differs = not same_sense or (figures and numbers(window))
-            if overlap >= 0.75 and differs and _comparable(claim, window):
+            if overlap >= 0.75 and differs and _is_single(window) and _comparable(claim, window):
                 best = Judgement("contradicts", overlap, window)
         return best
 

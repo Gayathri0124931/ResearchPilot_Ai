@@ -61,6 +61,8 @@ def test_library_stores_a_page_once_and_checks_quotes(embedder):
         ("Voltari sold 76,000 scooters.", "Last year Ekrin sold 67,000 scooters.", "neutral"),
         ("Voltari sold 76,000 scooters in 2024.", "Voltari sold 50,000 scooters in 2023.", "neutral"),
         ("The mine is profitable.", "The mine is not profitable.", "contradicts"),
+        # The words match only when two sentences are put together: not a conflict.
+        ("Voltari made 5 new scooters.", "Voltari made cars. It has 9 new scooters.", "neutral"),
         ("The mine is profitable.", "The weather was fine all week.", "neutral"),
     ],
 )

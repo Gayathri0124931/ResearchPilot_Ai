@@ -69,7 +69,7 @@ def write(ctx: RunContext, question: str, plan: Plan, claims: list[Claim]) -> Re
             against_citations=numbering.cite([e]),
         )
         for c in usable
-        for e in c.contradicted_by[:1]
+        for e in c.contradicted_by
     ]
     references = [
         Reference(number=n, source=ctx.library.sources[i], quotes=numbering.quotes[i])
