@@ -1,0 +1,50 @@
+{"document": "scooter-market", "label": "supported", "claim": "In 2024, people in Taruvia bought 186,000 electric scooters.", "id": "V01"}
+{"document": "scooter-market", "label": "contradicted", "claim": "In 2024, people in Taruvia bought 168,000 electric scooters.", "id": "V02"}
+{"document": "scooter-market", "label": "supported", "claim": "Voltari was the market leader for electric scooters in 2024.", "id": "V03"}
+{"document": "scooter-market", "label": "not_stated", "claim": "Voltari spent more on advertising than any other scooter brand in 2024.", "id": "V05"}
+{"document": "voltari-profile", "label": "supported", "claim": "Ilse Marant, who started Voltari, used to work as a railway engineer.", "id": "V06"}
+{"document": "voltari-profile", "label": "contradicted", "claim": "Voltari was founded in Dorsal in 2016.", "id": "V07"}
+{"document": "voltari-profile", "label": "not_stated", "claim": "Ilse Marant studied at the University of Lindow.", "id": "V09"}
+{"document": "voltari-profile", "label": "supported", "claim": "Voltari has no plans to build electric cars.", "id": "V10"}
+{"document": "ekrin-recall", "label": "supported", "claim": "Ekrin Mobility repairs recalled scooters at no cost to the owner.", "id": "V11"}
+{"document": "ekrin-recall", "label": "not_stated", "claim": "The recall cost Ekrin Mobility more than 10 million tarins.", "id": "V13"}
+{"document": "rider-burns", "label": "supported", "claim": "Two people burned their hands on Ekrin scooters before the recall.", "id": "V14"}
+{"document": "rider-burns", "label": "contradicted", "claim": "Two riders suffered severe burns on their faces.", "id": "V15"}
+{"document": "dorsal-factory", "label": "contradicted", "claim": "Voltari bought the land in Dorsal for 11 million tarins.", "id": "V17"}
+{"document": "dorsal-factory", "label": "not_stated", "claim": "Residents of Dorsal have protested against the factory.", "id": "V18"}
+{"document": "subsidy-cut", "label": "supported", "claim": "From April 2025, buyers of an electric scooter get 8,000 tarins.", "id": "V19"}
+{"document": "subsidy-cut", "label": "not_stated", "claim": "The subsidy also covers electric bicycles.", "id": "V21"}
+{"document": "ai-survey", "label": "supported", "claim": "In 2022, 22 percent of manufacturers in Taruvia used AI.", "id": "V22"}
+{"document": "ai-survey", "label": "supported", "claim": "Too few skilled workers is the obstacle to AI that manufacturers name most often.", "id": "V23"}
+{"document": "ai-survey", "label": "contradicted", "claim": "Predictive maintenance is the most common use of AI in Taruvian factories.", "id": "V25"}
+{"document": "ai-survey", "label": "not_stated", "claim": "Most manufacturers expect to use AI by 2030.", "id": "V26"}
+{"document": "sundhara-ai", "label": "supported", "claim": "Defects reaching the customers of Sundhara Motors dropped by 30 percent in the first year.", "id": "V27"}
+{"document": "sundhara-ai", "label": "contradicted", "claim": "The AI inspection system works perfectly on very shiny surfaces.", "id": "V29"}
+{"document": "clarivue-funding", "label": "supported", "claim": "Clarivue does not make a profit yet.", "id": "V30"}
+{"document": "clarivue-funding", "label": "contradicted", "claim": "Clarivue raised 64 million tarins in May 2024.", "id": "V31"}
+{"document": "union-ai", "label": "supported", "claim": "No inspection worker at the Lindow plant lost their job because of AI.", "id": "V33"}
+{"document": "union-ai", "label": "contradicted", "claim": "350 workers at the Lindow plant were dismissed after AI inspection arrived.", "id": "V34"}
+{"document": "union-ai", "label": "supported", "claim": "Affected workers have a right to 80 hours of retraining.", "id": "V35"}
+{"document": "lithium-mine", "label": "contradicted", "claim": "Most of the lithium from the Kestrel mine is used in Taruvia today.", "id": "V37"}
+{"document": "lithium-mine", "label": "not_stated", "claim": "The Kestrel mine employs 700 people.", "id": "V38"}
+{"document": "mine-water", "label": "supported", "claim": "The Kestrel mine used more water in 2023 than its permit allows.", "id": "V39"}
+{"document": "mine-water", "label": "not_stated", "claim": "Terrane Resources has appealed against the fine in court.", "id": "V41"}
+{"document": "battery-plant", "label": "supported", "claim": "Volta-Cell belongs to Voltari and Terrane Resources.", "id": "V42"}
+{"document": "battery-plant", "label": "contradicted", "claim": "Taruvia's first battery plant will employ 600 people.", "id": "V43"}
+{"document": "battery-recycling", "label": "supported", "claim": "There is only one plant that recycles lithium batteries in Taruvia.", "id": "V45"}
+{"document": "battery-recycling", "label": "contradicted", "claim": "Half of the used lithium batteries were recycled in Taruvia in 2024.", "id": "V46"}
+{"document": "desalination", "label": "supported", "claim": "Water was rationed for eleven weeks in 2019.", "id": "V47"}
+{"document": "desalination", "label": "not_stated", "claim": "The desalination plant harms fish near the coast.", "id": "V49"}
+{"document": "desalination-energy", "label": "supported", "claim": "More than half of the electricity for the desalination plant comes from the Saltmarsh wind farm.", "id": "V50"}
+{"document": "water-bills", "label": "contradicted", "claim": "Household water bills in Port Calden fell by 11 percent in 2024.", "id": "V51"}
+{"document": "northline-opening", "label": "supported", "claim": "The trip between Port Calden and Lindow on the Northline takes 68 minutes.", "id": "V53"}
+{"document": "northline-opening", "label": "contradicted", "claim": "The Northline cost 3.8 billion tarins.", "id": "V54"}
+{"document": "northline-opening", "label": "not_stated", "claim": "The Northline will be extended to Dorsal.", "id": "V55"}
+{"document": "northline-trips", "label": "contradicted", "claim": "Flights between Port Calden and Lindow have doubled since the Northline opened.", "id": "V57"}
+{"document": "northline-delay", "label": "supported", "claim": "Water in the Mount Sella tunnel was the main reason for the delay of the Northline.", "id": "V58"}
+{"document": "northline-delay", "label": "contradicted", "claim": "The Northline opened on time.", "id": "V59"}
+{"document": "telehealth-programme", "label": "contradicted", "claim": "Most telehealth patients live in cities.", "id": "V61"}
+{"document": "telehealth-nurses", "label": "contradicted", "claim": "The Nurses' Association wants to end the telehealth programme.", "id": "V62"}
+{"document": "telehealth-study", "label": "supported", "claim": "Diabetes patients who saw their doctor by video were as healthy as those who went to a clinic.", "id": "V63"}
+{"document": "telehealth-study", "label": "not_stated", "claim": "Video visits save patients money.", "id": "V65"}
+{"document": "telehealth-budget", "label": "supported", "claim": "The telehealth programme has funding until the end of 2026.", "id": "V66"}

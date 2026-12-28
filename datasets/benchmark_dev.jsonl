@@ -1,0 +1,8 @@
+{"id": "D01", "type": "single", "question": "How long does the Ekrin repair take?", "facts": ["ekrin-repair"]}
+{"id": "D02", "type": "single", "question": "What does a standard ticket for the Northline cost?", "facts": ["rail-ticket"]}
+{"id": "D03", "type": "several", "question": "How many jobs will the Dorsal factory create, and how much did Voltari pay for the land?", "facts": ["dorsal-jobs", "dorsal-land"]}
+{"id": "D04", "type": "several", "question": "When was Voltari founded, and how many scooters did it sell in 2024?", "facts": ["voltari-year", "voltari-sold"]}
+{"id": "D05", "type": "combine", "question": "How did the Northline change travel between Port Calden and Lindow?", "facts": ["rail-68", "rail-old"]}
+{"id": "D06", "type": "conflict", "question": "What do sources say about injuries caused by Ekrin scooters?", "facts": ["recall-none", "recall-two"]}
+{"id": "D07", "type": "unanswerable", "question": "How many universities are there in Taruvia?", "facts": []}
+{"id": "D08", "type": "unanswerable", "question": "What language do most people in Taruvia speak?", "facts": []}

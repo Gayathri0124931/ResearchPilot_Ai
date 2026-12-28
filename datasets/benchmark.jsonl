@@ -1,0 +1,50 @@
+{"id": "Q01", "type": "single", "question": "How many electric scooters were sold in Taruvia in 2024?", "facts": ["sales24"]}
+{"id": "Q02", "type": "single", "question": "Who founded Voltari?", "facts": ["voltari-founder"]}
+{"id": "Q03", "type": "single", "question": "How many people work at Voltari's factory in Henna Valley?", "facts": ["voltari-staff"]}
+{"id": "Q04", "type": "single", "question": "How many scooters did Ekrin Mobility recall in August 2024?", "facts": ["recall-size"]}
+{"id": "Q05", "type": "single", "question": "What share of Taruvian manufacturers used AI in 2024?", "facts": ["ai-38"]}
+{"id": "Q06", "type": "single", "question": "What is the most common use of AI in Taruvian factories?", "facts": ["ai-inspection"]}
+{"id": "Q07", "type": "single", "question": "Who led Clarivue's funding round in May 2024?", "facts": ["clarivue-lead"]}
+{"id": "Q08", "type": "single", "question": "How much did Sundhara Motors pay for its AI inspection system?", "facts": ["inspection-cost"]}
+{"id": "Q09", "type": "single", "question": "How many years is the Kestrel lithium mine expected to operate?", "facts": ["mine-life"]}
+{"id": "Q10", "type": "single", "question": "When does production start at Taruvia's first battery plant?", "facts": ["battery-start"]}
+{"id": "Q11", "type": "single", "question": "Which company runs the only lithium battery recycling plant in Taruvia?", "facts": ["reloop"]}
+{"id": "Q12", "type": "single", "question": "How much of Port Calden's drinking water comes from the desalination plant?", "facts": ["desal-share"]}
+{"id": "Q13", "type": "single", "question": "How long is the train journey from Port Calden to Lindow on the Northline?", "facts": ["rail-68"]}
+{"id": "Q14", "type": "single", "question": "How many trips did passengers make on the Northline in its first 100 days?", "facts": ["rail-trips"]}
+{"id": "Q15", "type": "single", "question": "What does the national telehealth programme cost per year?", "facts": ["tele-cost"]}
+{"id": "Q16", "type": "single", "question": "How much retraining is guaranteed to workers affected by AI inspection at Sundhara Motors?", "facts": ["union-80"]}
+{"id": "Q17", "type": "several", "question": "Who built the Port Calden desalination plant, and how much did it cost?", "facts": ["desal-builder", "desal-cost"]}
+{"id": "Q18", "type": "several", "question": "What will happen to the electric scooter subsidy in April 2025, and how many buyers had received it by the end of 2024?", "facts": ["subsidy-new", "subsidy-buyers"]}
+{"id": "Q19", "type": "several", "question": "Why was Terrane Resources fined, and how large was the fine?", "facts": ["fine", "fine-used", "fine-permit"]}
+{"id": "Q20", "type": "several", "question": "Which companies own the battery plant in Henna Valley, how much does it cost and how many people will it employ?", "facts": ["battery-owners", "battery-cost", "battery-jobs"]}
+{"id": "Q21", "type": "several", "question": "Who founded Clarivue, how many employees does it have and how much money did it raise in 2024?", "facts": ["clarivue-founders", "clarivue-staff", "clarivue-raise"]}
+{"id": "Q22", "type": "several", "question": "How much did water bills rise in Port Calden in 2024, and what does the average household pay now?", "facts": ["bills-11", "bills-38"]}
+{"id": "Q23", "type": "several", "question": "When did the Northline open, and how long is the line?", "facts": ["rail-date", "rail-km"]}
+{"id": "Q24", "type": "several", "question": "How much electricity does the desalination plant use per cubic metre, and how much of it comes from wind power?", "facts": ["desal-energy", "desal-wind"]}
+{"id": "Q25", "type": "several", "question": "What share of lithium batteries is recycled in Taruvia, and what is the government's target?", "facts": ["recycle-9", "recycle-50"]}
+{"id": "Q26", "type": "several", "question": "How many video consultations were held in 2024, and what share of the patients live in rural areas?", "facts": ["tele-640", "tele-rural"]}
+{"id": "Q27", "type": "several", "question": "What caused the Ekrin Mobility recall, and which supplier was blamed?", "facts": ["recall-cause", "recall-supplier"]}
+{"id": "Q28", "type": "several", "question": "What did the study of diabetes patients find about video visits, and which patients used them less?", "facts": ["tele-study", "tele-75"]}
+{"id": "Q29", "type": "several", "question": "What is the greatest barrier to AI in Taruvian factories, and how has the use of AI changed since 2022?", "facts": ["ai-barrier", "ai-22", "ai-38"]}
+{"id": "Q30", "type": "combine", "question": "Compare the 2024 market shares of Voltari, Ekrin Mobility and Sundhara Motors.", "facts": ["voltari-share", "ekrin-share", "sundhara-share"]}
+{"id": "Q31", "type": "combine", "question": "How far did the final cost of the Northline exceed its original budget, and what caused the increase?", "facts": ["rail-cost", "rail-budget", "rail-cause"]}
+{"id": "Q32", "type": "combine", "question": "What effects did AI inspection have on product quality and on jobs at Sundhara Motors?", "facts": ["defects", "union-350", "union-nobody"]}
+{"id": "Q33", "type": "combine", "question": "How is Voltari involved in the production of batteries and scooters in Henna Valley?", "facts": ["battery-owners", "voltari-capacity"]}
+{"id": "Q34", "type": "combine", "question": "What are the benefits and the costs of the Port Calden desalination plant for the city's residents?", "facts": ["desal-share", "desal-cost", "bills-11"]}
+{"id": "Q35", "type": "combine", "question": "How successful is the Northline compared with expectations, in passengers, cost and schedule?", "facts": ["rail-forecast", "rail-cost", "rail-budget", "rail-late"]}
+{"id": "Q36", "type": "combine", "question": "What is known about the environmental problems of lithium in Taruvia, from mining to recycling?", "facts": ["fine", "fine-used", "recycle-9"]}
+{"id": "Q37", "type": "combine", "question": "How strongly did the electric scooter market grow from 2023 to 2024, and what role did the subsidy play?", "facts": ["sales24", "sales23", "subsidy-old"]}
+{"id": "Q38", "type": "combine", "question": "How is the national telehealth programme funded, how much is it used and does it work as well as visits in person?", "facts": ["tele-cost", "tele-640", "tele-study"]}
+{"id": "Q39", "type": "conflict", "question": "When will Voltari open its second factory in Dorsal?", "facts": ["dorsal-2026", "dorsal-2027"]}
+{"id": "Q40", "type": "conflict", "question": "Was anybody injured before the Ekrin recall?", "facts": ["recall-none", "recall-two"]}
+{"id": "Q41", "type": "conflict", "question": "How much lithium did the Kestrel mine produce in 2024?", "facts": ["mine-14", "mine-11"]}
+{"id": "Q42", "type": "conflict", "question": "By how much did telehealth cut the average waiting time for a doctor in Taruvia?", "facts": ["tele-4", "tele-9"]}
+{"id": "Q43", "type": "conflict", "question": "What is planned for the Voltari factory in Dorsal, including the opening year and the number of jobs?", "facts": ["dorsal-2026", "dorsal-2027", "dorsal-jobs"]}
+{"id": "Q44", "type": "conflict", "question": "Describe the Kestrel lithium mine: its owner and its output in 2024.", "facts": ["mine-owner", "mine-14", "mine-11"]}
+{"id": "Q45", "type": "unanswerable", "question": "How many electric cars did Taruvia export to Japan in 2024?", "facts": []}
+{"id": "Q46", "type": "unanswerable", "question": "What is the salary of Voltari's chief executive?", "facts": []}
+{"id": "Q47", "type": "unanswerable", "question": "Which airline carries the most passengers in Taruvia?", "facts": []}
+{"id": "Q48", "type": "unanswerable", "question": "How many hospitals does Taruvia have?", "facts": []}
+{"id": "Q49", "type": "unanswerable", "question": "What was the inflation rate in Taruvia in 2024?", "facts": []}
+{"id": "Q50", "type": "unanswerable", "question": "Who won the 2024 general election in Taruvia?", "facts": []}

@@ -1,0 +1,530 @@
+/* An editor's desk: the report is a white sheet on a grey-green table, its sources sit in
+   the margin, a highlighter marks what is selected or disputed, and a red pencil strikes
+   out what failed the check. */
+:root {
+  --desk: #dfe6e2;
+  --sheet: #fff;
+  --ink: #16241d;
+  --soft: #4c5c54;
+  --line: #b9c6bf;
+  --green: #0b5d45;
+  --marker: #ffe874;
+  --red: #b3261e;
+  --serif: "Literata Variable", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font: 400 1rem/1.5 "Schibsted Grotesk Variable", system-ui, sans-serif;
+}
+
+h1,
+h2,
+p,
+ul,
+ol,
+blockquote,
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+a {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid #2f7fe0;
+  outline-offset: 2px;
+}
+
+.primary,
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.primary:hover:not(:disabled),
+.button:hover {
+  background: #084634;
+}
+
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hint,
+small {
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+
+.error {
+  padding: 0.6rem 0.9rem;
+  background: #fbe9e7;
+  color: var(--red);
+}
+
+.sheet {
+  background: var(--sheet);
+  box-shadow: 0 1px 0 var(--line), 0 18px 40px -28px #16241d80;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.top {
+  display: flex;
+  align-items: baseline;
+  gap: 2rem;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+}
+
+.top nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.top a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.top a:hover {
+  text-decoration: underline;
+}
+
+.brand {
+  font-size: 1.125rem;
+  font-weight: 750;
+}
+
+/* Home */
+.home {
+  display: grid;
+  grid-template-columns: minmax(0, 44rem) minmax(0, 20rem);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+  padding: 1.5rem clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+.ask {
+  display: grid;
+  gap: 1.1rem;
+  justify-items: start;
+  padding: clamp(1.25rem, 4vw, 3rem);
+}
+
+.ask textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #7d8d85;
+  border-radius: 0;
+  background: #f7faf8;
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.ask fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  align-items: center;
+  width: 100%;
+}
+
+.ask legend {
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.check {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--green);
+}
+
+.file {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.file input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.file:focus-within {
+  outline: 3px solid #2f7fe0;
+  outline-offset: 2px;
+}
+
+.files {
+  width: 100%;
+}
+
+.files li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.past {
+  padding-top: 1rem;
+}
+
+.past li {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.past ul {
+  margin-top: 0.6rem;
+}
+
+.past a {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--ink);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.failed {
+  color: var(--red);
+}
+
+/* Progress */
+.progress,
+.benchmark {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 60rem;
+  padding: 1.5rem clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+.benchmark > p {
+  max-width: 44rem;
+}
+
+.log li {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.working {
+  color: var(--soft);
+}
+
+/* Report */
+.reading {
+  display: grid;
+  grid-template-columns: minmax(0, 50rem) minmax(0, 21rem);
+  gap: 2rem;
+  align-items: start;
+  padding: 0.5rem clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+.report {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+  padding: clamp(1.25rem, 5vw, 4rem);
+}
+
+.report p,
+.report li,
+.report td {
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.report section {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.report section h2 {
+  font-size: 1.375rem;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.report .question {
+  margin-top: -1rem;
+  color: var(--soft);
+  font-style: italic;
+}
+
+.report .summary p {
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.cite {
+  margin: 0 0.1em 0 0.25em;
+  padding: 0 0.4em;
+  border: 0;
+  border-radius: 3px;
+  background: #e2ece7;
+  color: var(--green);
+  font: 600 0.8rem/1.5 "Schibsted Grotesk Variable", sans-serif;
+  vertical-align: 0.25em;
+}
+
+.cite:hover,
+.cite[aria-pressed="true"] {
+  background: var(--marker);
+  color: var(--ink);
+}
+
+.disputed {
+  background: linear-gradient(transparent 62%, var(--marker) 62% 94%, transparent 94%);
+}
+
+.versions li {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.report .open li {
+  padding: 0.35rem 0;
+  border-top: 1px solid var(--line);
+}
+
+details {
+  border-top: 1px solid var(--line);
+  padding-top: 0.9rem;
+}
+
+details + details {
+  margin-top: -0.75rem;
+}
+
+summary {
+  font-weight: 650;
+  cursor: pointer;
+}
+
+details > :not(summary) {
+  margin-top: 0.75rem;
+}
+
+.report details li {
+  font-size: 0.95rem;
+}
+
+.claims li {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.claims .disputed {
+  background: none;
+}
+
+.claims .verdict {
+  color: var(--green);
+  font: 650 0.9rem/1.7 "Schibsted Grotesk Variable", sans-serif;
+}
+
+.claims .disputed .verdict {
+  justify-self: start;
+  background: var(--marker);
+  color: var(--ink);
+}
+
+.claims .unsupported .verdict {
+  color: var(--red);
+}
+
+.claims .unsupported .claim-text {
+  color: var(--soft);
+  text-decoration: line-through var(--red) 1.5px;
+}
+
+/* Margin */
+.margin {
+  position: sticky;
+  top: 1rem;
+  display: grid;
+  gap: 0.9rem;
+  justify-items: start;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+}
+
+.margin ol {
+  width: 100%;
+}
+
+.margin li {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.25rem;
+  padding: 0.6rem;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.margin li.picked {
+  background: var(--marker);
+}
+
+.margin small {
+  display: block;
+}
+
+.margin .picked small {
+  color: var(--ink);
+}
+
+.number {
+  font-weight: 700;
+}
+
+.margin blockquote {
+  margin-top: 0.5rem;
+  font: 0.95rem/1.5 var(--serif);
+}
+
+.margin blockquote::before {
+  content: "“";
+}
+
+.margin blockquote::after {
+  content: "”";
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem 1rem 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  border-bottom: 2px solid var(--ink);
+}
+
+thead small {
+  display: block;
+  font-weight: 400;
+}
+
+tbody th {
+  font-weight: 400;
+}
+
+.benchmark .sheet {
+  padding: 1.5rem;
+}
+
+@media (max-width: 62rem) {
+  .home,
+  .reading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .margin {
+    position: static;
+    max-height: none;
+  }
+}
+
+@media (max-width: 36rem) {
+  .versions li,
+  .claims li,
+  .log li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+}

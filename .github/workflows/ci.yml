@@ -1,0 +1,102 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U test" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check . && ruff format --check .
+      - name: Tests on SQLite
+        run: python -m pytest -q
+      - name: Tests on PostgreSQL
+        run: python -m pytest -q
+        env:
+          TEST_DATABASE_URL: postgresql+psycopg://test:test@localhost/test
+
+  benchmark:
+    # Measures the extractive baseline with the neural search and fact checker. Needs no key.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt
+      - run: python -m backend.evaluation.benchmark --split dev
+        env:
+          MODELS: neural
+      - run: python -m backend.evaluation.benchmark | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          MODELS: neural
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-reports
+          path: reports/
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+
+  docker:
+    # Builds the images, starts everything and writes one report through the website.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "POSTGRES_PASSWORD=$(openssl rand -hex 16)" > .env
+      - run: docker compose up --build --detach --wait --wait-timeout 400
+      - name: Write a report from an uploaded document
+        run: |
+          set -e
+          curl -sf localhost:3000/api/health | tee /dev/stderr | grep -q nli-deberta
+          doc=$(curl -sf -F "file=@datasets/corpus/voltari-profile.md" localhost:3000/api/documents | jq -r .id)
+          id=$(jq -n --arg d "$doc" '{question: "How many people work at the Voltari factory?", use_web: false, document_ids: [$d]}' \
+            | curl -sf -H 'Content-Type: application/json' -d @- localhost:3000/api/research | jq -r .id)
+          for i in $(seq 60); do
+            state=$(curl -sf "localhost:3000/api/research/$id" | jq -r .status)
+            [ "$state" = done ] && break
+            [ "$state" = failed ] && break
+            sleep 2
+          done
+          curl -sf "localhost:3000/api/research/$id" | tee /dev/stderr | grep -q "2,300 people"
+          curl -sf "localhost:3000/api/research/$id/report.docx" -o report.docx && unzip -tq report.docx
+      - if: failure()
+        run: docker compose logs

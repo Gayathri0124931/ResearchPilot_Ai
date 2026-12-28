@@ -1,0 +1,868 @@
+{
+ "sales24": {
+  "match": [
+   [
+    "186,000"
+   ]
+  ],
+  "documents": [
+   "scooter-market"
+  ]
+ },
+ "sales23": {
+  "match": [
+   [
+    "121,000"
+   ]
+  ],
+  "documents": [
+   "scooter-market"
+  ]
+ },
+ "voltari-share": {
+  "match": [
+   [
+    "Voltari"
+   ],
+   [
+    "41"
+   ]
+  ],
+  "documents": [
+   "scooter-market"
+  ]
+ },
+ "ekrin-share": {
+  "match": [
+   [
+    "Ekrin"
+   ],
+   [
+    "27"
+   ]
+  ],
+  "documents": [
+   "scooter-market"
+  ]
+ },
+ "sundhara-share": {
+  "match": [
+   [
+    "Sundhara"
+   ],
+   [
+    "14"
+   ]
+  ],
+  "documents": [
+   "scooter-market"
+  ]
+ },
+ "subsidy-old": {
+  "match": [
+   [
+    "12,000"
+   ]
+  ],
+  "documents": [
+   "scooter-market",
+   "subsidy-cut"
+  ]
+ },
+ "subsidy-new": {
+  "match": [
+   [
+    "8,000"
+   ]
+  ],
+  "documents": [
+   "subsidy-cut"
+  ]
+ },
+ "subsidy-date": {
+  "match": [
+   [
+    "April 2025"
+   ]
+  ],
+  "documents": [
+   "subsidy-cut"
+  ]
+ },
+ "subsidy-buyers": {
+  "match": [
+   [
+    "140,000"
+   ]
+  ],
+  "documents": [
+   "subsidy-cut"
+  ]
+ },
+ "subsidy-end": {
+  "match": [
+   [
+    "2027"
+   ],
+   [
+    "end",
+    "scheme"
+   ]
+  ],
+  "documents": [
+   "subsidy-cut"
+  ]
+ },
+ "voltari-founder": {
+  "match": [
+   [
+    "Marant"
+   ]
+  ],
+  "documents": [
+   "voltari-profile"
+  ]
+ },
+ "voltari-year": {
+  "match": [
+   [
+    "2016"
+   ]
+  ],
+  "documents": [
+   "voltari-profile"
+  ]
+ },
+ "voltari-staff": {
+  "match": [
+   [
+    "2,300"
+   ]
+  ],
+  "documents": [
+   "voltari-profile"
+  ]
+ },
+ "voltari-capacity": {
+  "match": [
+   [
+    "90,000"
+   ]
+  ],
+  "documents": [
+   "voltari-profile"
+  ]
+ },
+ "voltari-sold": {
+  "match": [
+   [
+    "76,000"
+   ]
+  ],
+  "documents": [
+   "voltari-profile"
+  ]
+ },
+ "dorsal-2026": {
+  "match": [
+   [
+    "2026"
+   ],
+   [
+    "Dorsal",
+    "second factory"
+   ]
+  ],
+  "documents": [
+   "voltari-profile"
+  ]
+ },
+ "dorsal-2027": {
+  "match": [
+   [
+    "2027"
+   ],
+   [
+    "Dorsal",
+    "second factory"
+   ]
+  ],
+  "documents": [
+   "dorsal-factory"
+  ]
+ },
+ "dorsal-jobs": {
+  "match": [
+   [
+    "1,100"
+   ]
+  ],
+  "documents": [
+   "dorsal-factory"
+  ]
+ },
+ "dorsal-land": {
+  "match": [
+   [
+    "7 million"
+   ]
+  ],
+  "documents": [
+   "dorsal-factory"
+  ]
+ },
+ "recall-size": {
+  "match": [
+   [
+    "9,400"
+   ]
+  ],
+  "documents": [
+   "ekrin-recall"
+  ]
+ },
+ "recall-cause": {
+  "match": [
+   [
+    "connector"
+   ]
+  ],
+  "documents": [
+   "ekrin-recall"
+  ]
+ },
+ "recall-supplier": {
+  "match": [
+   [
+    "Norrin"
+   ]
+  ],
+  "documents": [
+   "ekrin-recall"
+  ]
+ },
+ "recall-none": {
+  "match": [
+   [
+    "nobody was injured",
+    "no one was injured",
+    "no injuries",
+    "nobody had been injured",
+    "no one had been injured",
+    "not injured",
+    "nobody",
+    "no one"
+   ]
+  ],
+  "documents": [
+   "ekrin-recall"
+  ]
+ },
+ "recall-two": {
+  "match": [
+   [
+    "two riders",
+    "two people",
+    "2 riders"
+   ],
+   [
+    "injured",
+    "burn",
+    "injuries"
+   ]
+  ],
+  "documents": [
+   "rider-burns"
+  ]
+ },
+ "ai-38": {
+  "match": [
+   [
+    "38"
+   ]
+  ],
+  "documents": [
+   "ai-survey"
+  ]
+ },
+ "ai-22": {
+  "match": [
+   [
+    "22"
+   ]
+  ],
+  "documents": [
+   "ai-survey"
+  ]
+ },
+ "ai-inspection": {
+  "match": [
+   [
+    "quality inspection"
+   ]
+  ],
+  "documents": [
+   "ai-survey"
+  ]
+ },
+ "ai-barrier": {
+  "match": [
+   [
+    "skilled staff",
+    "skilled"
+   ]
+  ],
+  "documents": [
+   "ai-survey"
+  ]
+ },
+ "defects": {
+  "match": [
+   [
+    "30 percent",
+    "30%"
+   ]
+  ],
+  "documents": [
+   "sundhara-ai"
+  ]
+ },
+ "inspection-cost": {
+  "match": [
+   [
+    "4.2 million"
+   ]
+  ],
+  "documents": [
+   "sundhara-ai"
+  ]
+ },
+ "inspection-builder": {
+  "match": [
+   [
+    "Clarivue"
+   ]
+  ],
+  "documents": [
+   "sundhara-ai"
+  ]
+ },
+ "clarivue-raise": {
+  "match": [
+   [
+    "18 million"
+   ]
+  ],
+  "documents": [
+   "clarivue-funding"
+  ]
+ },
+ "clarivue-lead": {
+  "match": [
+   [
+    "Harbour Fund"
+   ]
+  ],
+  "documents": [
+   "clarivue-funding"
+  ]
+ },
+ "clarivue-founders": {
+  "match": [
+   [
+    "Adeyo"
+   ],
+   [
+    "Strand"
+   ]
+  ],
+  "documents": [
+   "clarivue-funding"
+  ]
+ },
+ "clarivue-staff": {
+  "match": [
+   [
+    "64"
+   ]
+  ],
+  "documents": [
+   "clarivue-funding"
+  ]
+ },
+ "union-350": {
+  "match": [
+   [
+    "350"
+   ]
+  ],
+  "documents": [
+   "union-ai"
+  ]
+ },
+ "union-nobody": {
+  "match": [
+   [
+    "nobody",
+    "no one",
+    "no workers",
+    "none",
+    "no layoffs",
+    "without"
+   ],
+   [
+    "dismiss",
+    "laid off",
+    "layoff",
+    "lost"
+   ]
+  ],
+  "documents": [
+   "union-ai"
+  ]
+ },
+ "union-80": {
+  "match": [
+   [
+    "80 hours"
+   ]
+  ],
+  "documents": [
+   "union-ai"
+  ]
+ },
+ "mine-14": {
+  "match": [
+   [
+    "14,000"
+   ]
+  ],
+  "documents": [
+   "lithium-mine"
+  ]
+ },
+ "mine-11": {
+  "match": [
+   [
+    "11,500"
+   ]
+  ],
+  "documents": [
+   "mine-statistics"
+  ]
+ },
+ "mine-owner": {
+  "match": [
+   [
+    "Terrane"
+   ]
+  ],
+  "documents": [
+   "lithium-mine",
+   "mine-water",
+   "battery-plant"
+  ]
+ },
+ "mine-life": {
+  "match": [
+   [
+    "25 years"
+   ]
+  ],
+  "documents": [
+   "lithium-mine"
+  ]
+ },
+ "fine": {
+  "match": [
+   [
+    "2.5 million"
+   ]
+  ],
+  "documents": [
+   "mine-water"
+  ]
+ },
+ "fine-used": {
+  "match": [
+   [
+    "3.1 million"
+   ]
+  ],
+  "documents": [
+   "mine-water"
+  ]
+ },
+ "fine-permit": {
+  "match": [
+   [
+    "2.4 million"
+   ]
+  ],
+  "documents": [
+   "mine-water"
+  ]
+ },
+ "battery-cost": {
+  "match": [
+   [
+    "640 million"
+   ]
+  ],
+  "documents": [
+   "battery-plant"
+  ]
+ },
+ "battery-start": {
+  "match": [
+   [
+    "October 2025"
+   ]
+  ],
+  "documents": [
+   "battery-plant"
+  ]
+ },
+ "battery-jobs": {
+  "match": [
+   [
+    "900"
+   ]
+  ],
+  "documents": [
+   "battery-plant"
+  ]
+ },
+ "battery-owners": {
+  "match": [
+   [
+    "Voltari"
+   ],
+   [
+    "Terrane"
+   ]
+  ],
+  "documents": [
+   "battery-plant"
+  ]
+ },
+ "recycle-9": {
+  "match": [
+   [
+    "9 percent",
+    "9%"
+   ]
+  ],
+  "documents": [
+   "battery-recycling"
+  ]
+ },
+ "recycle-50": {
+  "match": [
+   [
+    "50 percent",
+    "50%"
+   ],
+   [
+    "2030"
+   ]
+  ],
+  "documents": [
+   "battery-recycling"
+  ]
+ },
+ "reloop": {
+  "match": [
+   [
+    "Reloop"
+   ]
+  ],
+  "documents": [
+   "battery-recycling"
+  ]
+ },
+ "desal-share": {
+  "match": [
+   [
+    "35 percent",
+    "35%"
+   ]
+  ],
+  "documents": [
+   "desalination"
+  ]
+ },
+ "desal-builder": {
+  "match": [
+   [
+    "Aquenta"
+   ]
+  ],
+  "documents": [
+   "desalination"
+  ]
+ },
+ "desal-cost": {
+  "match": [
+   [
+    "410 million"
+   ]
+  ],
+  "documents": [
+   "desalination"
+  ]
+ },
+ "desal-energy": {
+  "match": [
+   [
+    "3.4"
+   ]
+  ],
+  "documents": [
+   "desalination-energy"
+  ]
+ },
+ "desal-wind": {
+  "match": [
+   [
+    "60 percent",
+    "60%"
+   ]
+  ],
+  "documents": [
+   "desalination-energy"
+  ]
+ },
+ "bills-11": {
+  "match": [
+   [
+    "11 percent",
+    "11%"
+   ]
+  ],
+  "documents": [
+   "water-bills"
+  ]
+ },
+ "bills-38": {
+  "match": [
+   [
+    "38 tarins"
+   ]
+  ],
+  "documents": [
+   "water-bills"
+  ]
+ },
+ "rail-date": {
+  "match": [
+   [
+    "14 September 2024",
+    "September 14, 2024"
+   ]
+  ],
+  "documents": [
+   "northline-opening"
+  ]
+ },
+ "rail-km": {
+  "match": [
+   [
+    "212"
+   ]
+  ],
+  "documents": [
+   "northline-opening"
+  ]
+ },
+ "rail-68": {
+  "match": [
+   [
+    "68 minutes"
+   ]
+  ],
+  "documents": [
+   "northline-opening"
+  ]
+ },
+ "rail-old": {
+  "match": [
+   [
+    "2 hours"
+   ]
+  ],
+  "documents": [
+   "northline-opening"
+  ]
+ },
+ "rail-cost": {
+  "match": [
+   [
+    "5.1 billion"
+   ]
+  ],
+  "documents": [
+   "northline-opening"
+  ]
+ },
+ "rail-budget": {
+  "match": [
+   [
+    "3.8 billion"
+   ]
+  ],
+  "documents": [
+   "northline-delay"
+  ]
+ },
+ "rail-cause": {
+  "match": [
+   [
+    "Mount Sella",
+    "flood"
+   ]
+  ],
+  "documents": [
+   "northline-delay"
+  ]
+ },
+ "rail-late": {
+  "match": [
+   [
+    "three years",
+    "3 years"
+   ]
+  ],
+  "documents": [
+   "northline-delay"
+  ]
+ },
+ "rail-trips": {
+  "match": [
+   [
+    "1.9 million"
+   ]
+  ],
+  "documents": [
+   "northline-trips"
+  ]
+ },
+ "rail-forecast": {
+  "match": [
+   [
+    "23 percent",
+    "23%"
+   ]
+  ],
+  "documents": [
+   "northline-trips"
+  ]
+ },
+ "tele-640": {
+  "match": [
+   [
+    "640,000"
+   ]
+  ],
+  "documents": [
+   "telehealth-programme"
+  ]
+ },
+ "tele-rural": {
+  "match": [
+   [
+    "71 percent",
+    "71%"
+   ]
+  ],
+  "documents": [
+   "telehealth-programme"
+  ]
+ },
+ "tele-4": {
+  "match": [
+   [
+    "4 days",
+    "four days"
+   ]
+  ],
+  "documents": [
+   "telehealth-programme"
+  ]
+ },
+ "tele-9": {
+  "match": [
+   [
+    "9 days",
+    "nine days"
+   ]
+  ],
+  "documents": [
+   "telehealth-nurses"
+  ]
+ },
+ "tele-study": {
+  "match": [
+   [
+    "no difference",
+    "no significant difference",
+    "same",
+    "did not differ"
+   ]
+  ],
+  "documents": [
+   "telehealth-study"
+  ]
+ },
+ "tele-75": {
+  "match": [
+   [
+    "75"
+   ]
+  ],
+  "documents": [
+   "telehealth-study"
+  ]
+ },
+ "tele-cost": {
+  "match": [
+   [
+    "52 million"
+   ]
+  ],
+  "documents": [
+   "telehealth-budget"
+  ]
+ },
+ "tele-end": {
+  "match": [
+   [
+    "2026"
+   ]
+  ],
+  "documents": [
+   "telehealth-budget"
+  ]
+ },
+ "ekrin-repair": {
+  "match": [
+   [
+    "40 minutes",
+    "forty minutes"
+   ]
+  ],
+  "documents": [
+   "ekrin-recall"
+  ]
+ },
+ "rail-ticket": {
+  "match": [
+   [
+    "24 tarins"
+   ]
+  ],
+  "documents": [
+   "northline-opening"
+  ]
+ }
+}

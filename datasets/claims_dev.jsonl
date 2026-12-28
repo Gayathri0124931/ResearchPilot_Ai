@@ -1,0 +1,16 @@
+{"document": "scooter-market", "label": "contradicted", "claim": "Ekrin Mobility was the market leader for electric scooters in 2024.", "id": "V04"}
+{"document": "voltari-profile", "label": "contradicted", "claim": "The Voltari factory in Henna Valley can build 76,000 scooters per year.", "id": "V08"}
+{"document": "ekrin-recall", "label": "contradicted", "claim": "Ekrin Mobility recalled 4,900 electric scooters in August 2024.", "id": "V12"}
+{"document": "dorsal-factory", "label": "supported", "claim": "The new Voltari factory in Dorsal is expected to bring 1,100 jobs.", "id": "V16"}
+{"document": "subsidy-cut", "label": "contradicted", "claim": "The subsidy for electric scooters rises to 12,000 tarins on 1 April 2025.", "id": "V20"}
+{"document": "ai-survey", "label": "contradicted", "claim": "High cost is the greatest barrier to AI for Taruvian manufacturers.", "id": "V24"}
+{"document": "sundhara-ai", "label": "contradicted", "claim": "The AI inspection system at Sundhara Motors cost 2.4 million tarins.", "id": "V28"}
+{"document": "clarivue-funding", "label": "not_stated", "claim": "Clarivue plans to go public in 2026.", "id": "V32"}
+{"document": "lithium-mine", "label": "supported", "claim": "The Kestrel mine belongs to Terrane Resources.", "id": "V36"}
+{"document": "mine-water", "label": "contradicted", "claim": "The environment agency fined Terrane Resources 3.1 million tarins.", "id": "V40"}
+{"document": "battery-plant", "label": "not_stated", "claim": "The battery plant will export half of its production.", "id": "V44"}
+{"document": "desalination", "label": "contradicted", "claim": "The desalination plant in Port Calden supplies most of the city's drinking water.", "id": "V48"}
+{"document": "water-bills", "label": "supported", "claim": "Calden Water blames the desalination plant for the higher bills.", "id": "V52"}
+{"document": "northline-trips", "label": "supported", "claim": "The Northline carried more passengers in its first 100 days than expected.", "id": "V56"}
+{"document": "telehealth-programme", "label": "supported", "claim": "Doctors held 640,000 consultations by video in 2024.", "id": "V60"}
+{"document": "telehealth-study", "label": "contradicted", "claim": "Patients older than 75 used video visits more often than others.", "id": "V64"}
