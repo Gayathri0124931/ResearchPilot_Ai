@@ -264,6 +264,15 @@ small {
   color: var(--red);
 }
 
+.past .credit {
+  margin-top: 2rem;
+}
+
+.past .credit a {
+  display: inline;
+  color: var(--green);
+}
+
 /* Progress */
 .progress,
 .benchmark {

@@ -38,7 +38,12 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="ResearchPilot AI", version="1.0.0", lifespan=lifespan)
+app = FastAPI(
+    title="ResearchPilot AI",
+    version="1.0.0",
+    contact={"name": "Atmakuri Sai Gayathri", "url": "https://github.com/Gayathri0124931"},
+    lifespan=lifespan,
+)
 
 
 def get_db():

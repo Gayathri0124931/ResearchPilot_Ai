@@ -8,6 +8,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "ResearchPilot AI",
   description: "Research reports in which every sentence has been checked against its source.",
+  authors: [{ name: "Atmakuri Sai Gayathri", url: "https://github.com/Gayathri0124931" }],
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

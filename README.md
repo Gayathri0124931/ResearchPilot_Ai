@@ -145,3 +145,7 @@ reports/         measured results
 tests/
 docs/
 ```
+
+## Author
+
+**Atmakuri Sai Gayathri** ([@Gayathri0124931](https://github.com/Gayathri0124931))

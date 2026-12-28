@@ -164,6 +164,9 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        <p className="hint credit">
+          Made by <a href="https://github.com/Gayathri0124931">Atmakuri Sai Gayathri</a>
+        </p>
       </section>
     </main>
   );
