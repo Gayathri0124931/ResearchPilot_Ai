@@ -45,6 +45,6 @@ docker compose -f docker-compose.yml -f docker-compose.aws.yml up --build -d
 
 Caddy gets a certificate for the domain by itself. Everybody who knows the password uses your Gemini and Tavily quota, so share it with care.
 
-## For real production use
+## Before real production use
 
 Add user accounts, move PostgreSQL to RDS, keep the secrets in AWS Secrets Manager, and run the research jobs in a separate worker with a queue such as SQS, so that a restart does not interrupt them.

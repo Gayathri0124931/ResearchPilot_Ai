@@ -1,8 +1,8 @@
 """Decides whether a text supports a claim, contradicts it, or says nothing about it.
 
 The neural verifier uses a natural language inference (NLI) model that runs on the CPU.
-It is independent of the language model that wrote the claim, so it does not share its
-mistakes, and it costs nothing. Numbers are checked separately by code, because NLI
+A different model wrote the claim, so the two are unlikely to make the same mistake, and
+a check costs nothing. Numbers are checked separately by code, because NLI
 models are known to overlook a wrong figure.
 """
 

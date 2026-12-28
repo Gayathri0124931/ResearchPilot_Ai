@@ -5,7 +5,7 @@
                   |   +-> writer -> report                                            |
                   +-------------------------------------------------------------------+
 
-The supervisor is code, not a language model. It sends out the researchers, repeats tasks
+The supervisor is plain Python. It sends out the researchers, repeats tasks
 that have no verified answer with a new search, and stops after a fixed number of rounds,
 so a run always ends and its cost has an upper limit.
 """
