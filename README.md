@@ -81,19 +81,22 @@ To put it online, see [docs/DEPLOY_AWS.md](docs/DEPLOY_AWS.md).
 
 ## Benchmark
 
-The benchmark asks 50 questions about 25 articles on an invented country. Every right answer is known, and no model can answer from memory. The results below are for the extractive baseline, which copies the closest sentences and doesn't use an LLM. Gemini and live web search have not been measured yet.
+The benchmark asks 50 questions about 25 articles on an invented country. Every right answer is known, and no model can answer from memory. The table compares two systems: the extractive baseline, which copies the closest sentences and doesn't use an LLM, and the full system running on Gemini 3.5 Flash-Lite. Live web search (Tavily) has not been measured yet, because the benchmark uses the fixed local articles.
 
-| Metric | Baseline |
-|---|---|
-| Questions answered completely | 56.8% (25 of 44, 95% CI 42 to 70%) |
-| Required facts found | 70.1% (61 of 87) |
-| Citation precision | 100% (95 of 95) |
-| Conflicts between sources pointed out | 4 of 6 |
-| Reported conflicts that are real | 9 of 9 |
-| Unanswerable questions left open | 1 of 6 |
-| Research tasks completed | 90.0% (54 of 60) |
-| Publishers cited per report | 2.3 |
-| Seconds per report | 1.4 |
+| Metric | Baseline | Gemini |
+|---|---|---|
+| Questions answered completely | 56.8% (25 of 44) | 50.0% (22 of 44) |
+| Required facts found | 70.1% (61 of 87) | 63.2% (55 of 87) |
+| Citation precision | 100% (95 of 95) | 97.2% (106 of 109) |
+| Conflicts between sources pointed out | 4 of 6 | 4 of 6 |
+| Reported conflicts that are real | 9 of 9 | 7 of 8 |
+| Unanswerable questions left open | 1 of 6 | 6 of 6 |
+| Research tasks completed | 90.0% (54 of 60) | 67.1% (47 of 70) |
+| Publishers cited per report | 2.3 | 1.0 |
+| Seconds per report | 1.4 | 19.5 |
+| Model cost per report | $0 | $0.00235 |
+
+On this benchmark the simple baseline scored higher than Gemini on most measures. Gemini's clearest advantage is on the questions with no answer in the articles: it left all six open, where the baseline answered five of them. Gemini also reported one conflict that isn't in the sources, and it finished fewer research tasks. These results come from one run of each system, so the gaps should be read with the confidence intervals in the full report.
 
 The fact checker on 50 hand-labelled claims:
 
