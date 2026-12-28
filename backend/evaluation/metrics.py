@@ -70,3 +70,12 @@ def judge_citations(statements: list[dict], wanted: list[str], facts: dict) -> l
         right = {d for f in (wanted if statement["disputed"] else stated) for d in facts[f]["documents"]}
         verdicts += [d in right for d in statement["documents"]]
     return verdicts
+
+
+def is_real_conflict(point: tuple[str, str], conflicts: list[list[str]], facts: dict) -> bool:
+    """Do the two statements give the two versions of a conflict that is in the collection?"""
+    one, two = point
+    return any(
+        (states(one, facts[a]) and states(two, facts[b])) or (states(one, facts[b]) and states(two, facts[a]))
+        for a, b in conflicts
+    )

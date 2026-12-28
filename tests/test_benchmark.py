@@ -40,6 +40,15 @@ def test_citation_precision_uses_the_answer_key():
     assert m.judge_citations([{**said, "text": "Nothing known"}], ["x", "y"], facts) == []
 
 
+def test_only_known_contradictions_count_as_conflicts():
+    facts, conflicts = b.load_facts(), b.load_conflicts()
+    early = "Voltari will open its second factory in Dorsal in 2026."
+    late = "The Dorsal factory opens in 2027."
+    assert m.is_real_conflict((early, late), conflicts, facts)
+    assert m.is_real_conflict((late, early), conflicts, facts)
+    assert not m.is_real_conflict((early, early), conflicts, facts)
+
+
 def test_ratio_has_a_confidence_interval():
     r = m.ratio([True] * 9 + [False])
     assert (r["value"], round(r["low"], 3), round(r["high"], 3)) == (0.9, 0.596, 0.982)

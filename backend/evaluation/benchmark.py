@@ -39,6 +39,11 @@ def load_facts() -> dict:
     return json.loads((DATA / "facts.json").read_text("utf-8"))
 
 
+def load_conflicts() -> list[list[str]]:
+    """The four points on which articles of the collection contradict each other."""
+    return json.loads((DATA / "conflicts.json").read_text("utf-8"))
+
+
 def ask(row: dict, provider: str, search: CorpusSearch, embedder: Embedder, verifier: Verifier) -> dict:
     outcome = run_research(
         row["question"],
@@ -57,7 +62,14 @@ def ask(row: dict, provider: str, search: CorpusSearch, embedder: Embedder, veri
         "found": m.found_facts(statements, row["facts"], facts),
         "citations": m.judge_citations(statements, row["facts"], facts),
         "statements": statements,
-        "disputed": len(report.disputed),
+        "disputed": [
+            {
+                "statement": d.statement,
+                "against": d.against,
+                "real": m.is_real_conflict((d.statement, d.against), load_conflicts(), facts),
+            }
+            for d in report.disputed
+        ],
         "publishers": sorted({r.source.publisher for r in report.references}),
         "tasks": len(outcome.plan.tasks),
         "tasks_answered": len(outcome.plan.tasks) - len(report.unanswered),
@@ -142,8 +154,8 @@ def summarise(results: list[dict], planned: int, stopped: str | None, model: str
         },
         "citation_precision": m.ratio([c for r in results for c in r["citations"]]),
         "unanswerable_left_open": m.ratio([not r["statements"] for r in unanswerable]),
-        "conflicts_flagged": m.ratio([r["disputed"] > 0 for r in conflicts]),
-        "false_conflicts": m.ratio([r["disputed"] > 0 for r in results if r["type"] != "conflict"]),
+        "conflicts_flagged": m.ratio([any(d["real"] for d in r["disputed"]) for r in conflicts]),
+        "disputes_real": m.ratio([d["real"] for r in results for d in r["disputed"]]),
         "task_completion": m.ratio(
             [i < r["tasks_answered"] for r in answerable for i in range(r["tasks"])]
         ),
@@ -201,7 +213,7 @@ def to_markdown(s: dict, results: list[dict]) -> str:
         f"| Citation precision | {share(s['citation_precision'])} |",
         f"| Unanswerable questions left open | {share(s['unanswerable_left_open'])} |",
         f"| Conflicts between sources pointed out | {share(s['conflicts_flagged'])} |",
-        f"| Conflicts reported where there are none | {share(s['false_conflicts'])} |",
+        f"| Reported conflicts that are real | {share(s['disputes_real'])} |",
         f"| Research tasks completed | {share(s['task_completion'])} |",
         f"| Publishers cited per report | {s['publishers_per_report'] or 0:.1f} |",
         f"| Several publishers cited where the answer needs them | {share(s['several_sources_used'])} |",
@@ -241,10 +253,13 @@ def to_markdown(s: dict, results: list[dict]) -> str:
             problems.append("answered, but the sources do not say")
         if not all(r["citations"]):
             problems.append(f"{r['citations'].count(False)} wrong citations")
-        if r["type"] == "conflict" and not r["disputed"]:
+        if r["type"] == "conflict" and not any(d["real"] for d in r["disputed"]):
             problems.append("conflict not pointed out")
-        if r["type"] != "conflict" and r["disputed"]:
-            problems.append("reports a conflict that does not exist")
+        problems += [
+            f'reports a conflict that does not exist: "{d["statement"]}" against "{d["against"]}"'
+            for d in r["disputed"]
+            if not d["real"]
+        ]
         if problems:
             lines.append(f"| {r['id']} | {r['question']} | {'; '.join(problems)} |")
     return "\n".join(lines) + "\n"
