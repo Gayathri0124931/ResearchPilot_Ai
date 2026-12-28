@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-28T07:48:16+00:00",
+  "generated_at": "2026-12-28T07:52:18+00:00",
   "model": "extractive-baseline",
   "questions": 50,
   "missing": 0,
@@ -57,11 +57,11 @@
    }
   },
   "citation_precision": {
-   "value": 0.9897959183673469,
-   "good": 97,
-   "total": 98,
-   "low": 0.9444438369076963,
-   "high": 0.9981964986722632
+   "value": 1.0,
+   "good": 95,
+   "total": 95,
+   "low": 0.9611337736337737,
+   "high": 1.0
   },
   "unanswerable_left_open": {
    "value": 0.16666666666666666,
@@ -78,11 +78,11 @@
    "high": 0.903230667440783
   },
   "disputes_real": {
-   "value": 0.6,
+   "value": 1.0,
    "good": 9,
-   "total": 15,
-   "low": 0.357464427565077,
-   "high": 0.8017577191740534
+   "total": 9,
+   "low": 0.7008472464490406,
+   "high": 1.0
   },
   "task_completion": {
    "value": 0.9,
@@ -91,7 +91,7 @@
    "low": 0.7985030550748896,
    "high": 0.9533578005427641
   },
-  "publishers_per_report": 2.3863636363636362,
+  "publishers_per_report": 2.3181818181818183,
   "several_sources_used": {
    "value": 0.9285714285714286,
    "good": 13,
@@ -104,9 +104,9 @@
   "claims_total": 150,
   "sentences_replaced": 0,
   "seconds": {
-   "mean": 1.932,
-   "p50": 1.99,
-   "p95": 2.46
+   "mean": 1.3618,
+   "p50": 1.41,
+   "p95": 1.77
   },
   "llm_calls_per_report": 0,
   "cost_per_report_usd": 0.0,
@@ -135,11 +135,11 @@
     "high": 0.9269323397589488
    },
    "exact_label": {
-    "value": 0.74,
-    "good": 37,
+    "value": 0.7,
+    "good": 35,
     "total": 50,
-    "low": 0.6044657801100008,
-    "high": 0.8412862034863261
+    "low": 0.562493877226366,
+    "high": 0.8089661091039063
    },
    "mistakes": [
     {
@@ -306,7 +306,7 @@
      "label": "supported",
      "claim": "Diabetes patients who saw their doctor by video were as healthy as those who went to a clinic.",
      "id": "V63",
-     "said": "contradicted"
+     "said": "not_stated"
     }
    ]
   }
@@ -374,7 +374,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.1
+   "seconds": 1.61
   },
   {
    "id": "Q02",
@@ -446,7 +446,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.08
+   "seconds": 1.47
   },
   {
    "id": "Q03",
@@ -512,7 +512,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.08
+   "seconds": 1.48
   },
   {
    "id": "Q04",
@@ -578,7 +578,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.9
+   "seconds": 1.28
   },
   {
    "id": "Q05",
@@ -642,7 +642,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.84
+   "seconds": 1.31
   },
   {
    "id": "Q06",
@@ -706,7 +706,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.84
+   "seconds": 1.21
   },
   {
    "id": "Q07",
@@ -747,19 +747,12 @@
     {
      "text": "The inspection system was built by the start-up Clarivue and cost 4.2 million tarins.",
      "documents": [
-      "clarivue-funding",
       "sundhara-ai"
      ],
-     "disputed": true
+     "disputed": false
     }
    ],
-   "disputed": [
-    {
-     "statement": "The inspection system was built by the start-up Clarivue and cost 4.2 million tarins.",
-     "against": "Clarivue raised 18 million tarins in May 2024 in a funding round led by Harbour Fund. The start-up wants to use the money to enter two neighbouring countries.",
-     "real": false
-    }
-   ],
+   "disputed": [],
    "publishers": [
     "Startup Courier",
     "Tech Taruvia"
@@ -768,8 +761,8 @@
    "tasks_answered": 1,
    "rounds": 1,
    "claims": {
-    "supported": 2,
-    "disputed": 1,
+    "supported": 3,
+    "disputed": 0,
     "unsupported": 0
    },
    "quotes_rejected": 0,
@@ -778,7 +771,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.8
+   "seconds": 1.19
   },
   {
    "id": "Q08",
@@ -839,7 +832,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.99
+   "seconds": 1.41
   },
   {
    "id": "Q09",
@@ -854,18 +847,16 @@
     {
      "text": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
      "documents": [
-      "lithium-mine",
-      "mine-water"
+      "lithium-mine"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
      "documents": [
-      "lithium-mine",
-      "mine-water"
+      "lithium-mine"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "According to customs and tax data, the Kestrel mine produced 11,500 tonnes of lithium in 2024.",
@@ -882,15 +873,8 @@
      "disputed": false
     }
    ],
-   "disputed": [
-    {
-     "statement": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
-     "against": "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water. The mine used 3.1 million cubic metres in 2023, while its permit allows 2.4 million cubic metres a year.",
-     "real": false
-    }
-   ],
+   "disputed": [],
    "publishers": [
-    "Green Monitor",
     "Mining Review",
     "National Statistics Office"
    ],
@@ -898,8 +882,8 @@
    "tasks_answered": 1,
    "rounds": 1,
    "claims": {
-    "supported": 2,
-    "disputed": 1,
+    "supported": 3,
+    "disputed": 0,
     "unsupported": 0
    },
    "quotes_rejected": 0,
@@ -908,7 +892,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.96
+   "seconds": 1.37
   },
   {
    "id": "Q10",
@@ -968,7 +952,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.04
+   "seconds": 1.47
   },
   {
    "id": "Q11",
@@ -1028,7 +1012,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.21
+   "seconds": 1.58
   },
   {
    "id": "Q12",
@@ -1094,7 +1078,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.06
+   "seconds": 1.44
   },
   {
    "id": "Q13",
@@ -1147,7 +1131,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.11
+   "seconds": 0.75
   },
   {
    "id": "Q14",
@@ -1213,7 +1197,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.62
+   "seconds": 1.19
   },
   {
    "id": "Q15",
@@ -1286,7 +1270,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.7
+   "seconds": 1.17
   },
   {
    "id": "Q16",
@@ -1347,7 +1331,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.02
+   "seconds": 1.39
   },
   {
    "id": "Q17",
@@ -1409,7 +1393,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.11
+   "seconds": 1.46
   },
   {
    "id": "Q18",
@@ -1488,7 +1472,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.44
+   "seconds": 1.73
   },
   {
    "id": "Q19",
@@ -1555,7 +1539,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.19
+   "seconds": 1.54
   },
   {
    "id": "Q20",
@@ -1641,7 +1625,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.49
+   "seconds": 1.72
   },
   {
    "id": "Q21",
@@ -1680,10 +1664,9 @@
     {
      "text": "The inspection system was built by the start-up Clarivue and cost 4.2 million tarins.",
      "documents": [
-      "clarivue-funding",
       "sundhara-ai"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "Clarivue raised 18 million tarins in May 2024 in a funding round led by Harbour Fund.",
@@ -1693,13 +1676,7 @@
      "disputed": false
     }
    ],
-   "disputed": [
-    {
-     "statement": "The inspection system was built by the start-up Clarivue and cost 4.2 million tarins.",
-     "against": "Clarivue raised 18 million tarins in May 2024 in a funding round led by Harbour Fund. The start-up wants to use the money to enter two neighbouring countries.",
-     "real": false
-    }
-   ],
+   "disputed": [],
    "publishers": [
     "Startup Courier",
     "Tech Taruvia"
@@ -1708,8 +1685,8 @@
    "tasks_answered": 1,
    "rounds": 2,
    "claims": {
-    "supported": 2,
-    "disputed": 1,
+    "supported": 3,
+    "disputed": 0,
     "unsupported": 0
    },
    "quotes_rejected": 0,
@@ -1718,7 +1695,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.13
+   "seconds": 1.46
   },
   {
    "id": "Q22",
@@ -1802,7 +1779,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.42
+   "seconds": 1.57
   },
   {
    "id": "Q23",
@@ -1868,7 +1845,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.94
+   "seconds": 1.41
   },
   {
    "id": "Q24",
@@ -1952,7 +1929,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.43
+   "seconds": 1.77
   },
   {
    "id": "Q25",
@@ -2033,7 +2010,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.69
+   "seconds": 1.94
   },
   {
    "id": "Q26",
@@ -2100,7 +2077,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.4
+   "seconds": 0.98
   },
   {
    "id": "Q27",
@@ -2167,7 +2144,7 @@
    "disputed": [
     {
      "statement": "The company said that nobody was injured before the Ekrin recall.",
-     "against": "Two riders were injured before the Ekrin recall in August 2024, according to hospital records seen by this magazine. Both suffered minor burns on their hands while they unplugged a charging scooter.",
+     "against": "Two riders were injured before the Ekrin recall in August 2024, according to hospital records seen by this magazine.",
      "real": true
     }
    ],
@@ -2189,7 +2166,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.24
+   "seconds": 1.62
   },
   {
    "id": "Q28",
@@ -2255,7 +2232,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.92
+   "seconds": 1.4
   },
   {
    "id": "Q29",
@@ -2338,7 +2315,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.31
+   "seconds": 1.59
   },
   {
    "id": "Q30",
@@ -2408,7 +2385,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.6
+   "seconds": 1.18
   },
   {
    "id": "Q31",
@@ -2492,7 +2469,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.19
+   "seconds": 1.55
   },
   {
    "id": "Q32",
@@ -2559,7 +2536,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.94
+   "seconds": 1.41
   },
   {
    "id": "Q33",
@@ -2627,7 +2604,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.07
+   "seconds": 1.48
   },
   {
    "id": "Q34",
@@ -2695,7 +2672,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.89
+   "seconds": 1.29
   },
   {
    "id": "Q35",
@@ -2765,7 +2742,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.73
+   "seconds": 1.23
   },
   {
    "id": "Q36",
@@ -2832,7 +2809,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.92
+   "seconds": 1.38
   },
   {
    "id": "Q37",
@@ -2915,7 +2892,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.46
+   "seconds": 1.77
   },
   {
    "id": "Q38",
@@ -2989,7 +2966,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.99
+   "seconds": 1.42
   },
   {
    "id": "Q39",
@@ -3067,7 +3044,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.1
+   "seconds": 1.47
   },
   {
    "id": "Q40",
@@ -3121,7 +3098,7 @@
    "disputed": [
     {
      "statement": "The company said that nobody was injured before the Ekrin recall.",
-     "against": "Two riders were injured before the Ekrin recall in August 2024, according to hospital records seen by this magazine. Both suffered minor burns on their hands while they unplugged a charging scooter.",
+     "against": "Two riders were injured before the Ekrin recall in August 2024, according to hospital records seen by this magazine.",
      "real": true
     }
    ],
@@ -3143,7 +3120,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.73
+   "seconds": 1.24
   },
   {
    "id": "Q41",
@@ -3160,8 +3137,7 @@
    "citations": [
     true,
     true,
-    true,
-    false
+    true
    ],
    "statements": [
     {
@@ -3181,10 +3157,9 @@
     {
      "text": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
      "documents": [
-      "lithium-mine",
-      "mine-water"
+      "lithium-mine"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "The Kestrel lithium mine in the Arrow Hills opened in 2022.",
@@ -3194,15 +3169,8 @@
      "disputed": false
     }
    ],
-   "disputed": [
-    {
-     "statement": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
-     "against": "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water. The mine used 3.1 million cubic metres in 2023, while its permit allows 2.4 million cubic metres a year.",
-     "real": false
-    }
-   ],
+   "disputed": [],
    "publishers": [
-    "Green Monitor",
     "Mining Review",
     "National Statistics Office"
    ],
@@ -3210,8 +3178,8 @@
    "tasks_answered": 1,
    "rounds": 1,
    "claims": {
-    "supported": 2,
-    "disputed": 1,
+    "supported": 3,
+    "disputed": 0,
     "unsupported": 0
    },
    "quotes_rejected": 0,
@@ -3220,7 +3188,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.94
+   "seconds": 1.37
   },
   {
    "id": "Q42",
@@ -3299,7 +3267,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.91
+   "seconds": 1.34
   },
   {
    "id": "Q43",
@@ -3376,7 +3344,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.13
+   "seconds": 1.5
   },
   {
    "id": "Q44",
@@ -3395,26 +3363,22 @@
    "citations": [
     true,
     true,
-    true,
-    true,
     true
    ],
    "statements": [
     {
      "text": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
      "documents": [
-      "lithium-mine",
-      "mine-water"
+      "lithium-mine"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
      "documents": [
-      "lithium-mine",
-      "mine-water"
+      "lithium-mine"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "According to customs and tax data, the Kestrel mine produced 11,500 tonnes of lithium in 2024.",
@@ -3431,15 +3395,8 @@
      "disputed": false
     }
    ],
-   "disputed": [
-    {
-     "statement": "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said.",
-     "against": "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water. The mine used 3.1 million cubic metres in 2023, while its permit allows 2.4 million cubic metres a year.",
-     "real": false
-    }
-   ],
+   "disputed": [],
    "publishers": [
-    "Green Monitor",
     "Mining Review",
     "National Statistics Office"
    ],
@@ -3447,8 +3404,8 @@
    "tasks_answered": 1,
    "rounds": 1,
    "claims": {
-    "supported": 2,
-    "disputed": 1,
+    "supported": 3,
+    "disputed": 0,
     "unsupported": 0
    },
    "quotes_rejected": 0,
@@ -3457,7 +3414,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.94
+   "seconds": 1.4
   },
   {
    "id": "Q45",
@@ -3516,7 +3473,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.99
+   "seconds": 1.41
   },
   {
    "id": "Q46",
@@ -3543,10 +3500,9 @@
     {
      "text": "The council sold the land to Voltari for 7 million tarins.",
      "documents": [
-      "dorsal-factory",
-      "battery-plant"
+      "dorsal-factory"
      ],
-     "disputed": true
+     "disputed": false
     },
     {
      "text": "Voltari will open its second factory in Dorsal in 2026, she told shareholders in the spring.",
@@ -3559,11 +3515,6 @@
    ],
    "disputed": [
     {
-     "statement": "The council sold the land to Voltari for 7 million tarins.",
-     "against": "Taruvia's first battery plant is being built in Henna Valley by Volta-Cell, a joint venture of Voltari and Terrane Resources. The battery plant costs 640 million tarins.",
-     "real": false
-    },
-    {
      "statement": "Voltari will open its second factory in Dorsal in 2026, she told shareholders in the spring.",
      "against": "Voltari will open its second factory in Dorsal in 2027, one year later than first planned, Dorsal's mayor Tomas Reyk said on Thursday.",
      "real": true
@@ -3571,15 +3522,14 @@
    ],
    "publishers": [
     "Dorsal Herald",
-    "Motor Ledger",
-    "Taruvia Business Daily"
+    "Motor Ledger"
    ],
    "tasks": 1,
    "tasks_answered": 1,
    "rounds": 1,
    "claims": {
-    "supported": 1,
-    "disputed": 2,
+    "supported": 2,
+    "disputed": 1,
     "unsupported": 0
    },
    "quotes_rejected": 0,
@@ -3588,7 +3538,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 2.08
+   "seconds": 1.48
   },
   {
    "id": "Q47",
@@ -3631,7 +3581,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 0.82
+   "seconds": 0.56
   },
   {
    "id": "Q48",
@@ -3674,7 +3624,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 0.81
+   "seconds": 0.54
   },
   {
    "id": "Q49",
@@ -3733,7 +3683,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 1.93
+   "seconds": 1.33
   },
   {
    "id": "Q50",
@@ -3759,7 +3709,7 @@
    "tokens_in": 0,
    "tokens_out": 0,
    "cost_usd": 0.0,
-   "seconds": 0.37
+   "seconds": 0.23
   }
  ]
 }

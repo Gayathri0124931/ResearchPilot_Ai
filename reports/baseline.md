@@ -8,17 +8,17 @@ This is the **extractive baseline**. It copies the closest sentences from the so
 |---|---|
 | Questions answered completely | 56.8% (25/44, 95% CI 42 to 70%) |
 | Required facts found | 70.1% (61/87, 95% CI 60 to 79%) |
-| Citation precision | 99.0% (97/98, 95% CI 94 to 100%) |
+| Citation precision | 100.0% (95/95, 95% CI 96 to 100%) |
 | Unanswerable questions left open | 16.7% (1/6, 95% CI 3 to 56%) |
 | Conflicts between sources pointed out | 66.7% (4/6, 95% CI 30 to 90%) |
-| Reported conflicts that are real | 60.0% (9/15, 95% CI 36 to 80%) |
+| Reported conflicts that are real | 100.0% (9/9, 95% CI 70 to 100%) |
 | Research tasks completed | 90.0% (54/60, 95% CI 80 to 95%) |
-| Publishers cited per report | 2.4 |
+| Publishers cited per report | 2.3 |
 | Several publishers cited where the answer needs them | 92.9% (13/14, 95% CI 69 to 99%) |
 | Claims rejected by the fact checker | 0 of 150 |
 | Quotes rejected because the source does not contain them | 0 |
 | Sentences replaced or removed by the final check | 0 |
-| Seconds per report, mean / p50 / p95 | 1.9 / 2.0 / 2.5 |
+| Seconds per report, mean / p50 / p95 | 1.4 / 1.4 / 1.8 |
 | Model calls per report | 0.0 |
 | Model cost per report | $0.00000 |
 
@@ -50,9 +50,8 @@ Mistakes of `cross-encoder/nli-deberta-v3-small`:
 
 | ID | Question | Problem |
 |---|---|---|
-| Q07 | Who led Clarivue's funding round in May 2024? | reports a conflict that does not exist: "The inspection system was built by the start-up Clarivue and cost 4.2 million tarins." against "Clarivue raised 18 million tarins in May 2024 in a funding round led by Harbour Fund. The start-up wants to use the money to enter two neighbouring countries." |
 | Q08 | How much did Sundhara Motors pay for its AI inspection system? | missing: inspection-cost |
-| Q09 | How many years is the Kestrel lithium mine expected to operate? | missing: mine-life; reports a conflict that does not exist: "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said." against "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water. The mine used 3.1 million cubic metres in 2023, while its permit allows 2.4 million cubic metres a year." |
+| Q09 | How many years is the Kestrel lithium mine expected to operate? | missing: mine-life |
 | Q10 | When does production start at Taruvia's first battery plant? | missing: battery-start |
 | Q11 | Which company runs the only lithium battery recycling plant in Taruvia? | missing: reloop |
 | Q13 | How long is the train journey from Port Calden to Lindow on the Northline? | missing: rail-68 |
@@ -60,7 +59,6 @@ Mistakes of `cross-encoder/nli-deberta-v3-small`:
 | Q17 | Who built the Port Calden desalination plant, and how much did it cost? | missing: desal-builder, desal-cost |
 | Q18 | What will happen to the electric scooter subsidy in April 2025, and how many buyers had received it by the end of 2024? | missing: subsidy-buyers |
 | Q19 | Why was Terrane Resources fined, and how large was the fine? | missing: fine-used, fine-permit |
-| Q21 | Who founded Clarivue, how many employees does it have and how much money did it raise in 2024? | reports a conflict that does not exist: "The inspection system was built by the start-up Clarivue and cost 4.2 million tarins." against "Clarivue raised 18 million tarins in May 2024 in a funding round led by Harbour Fund. The start-up wants to use the money to enter two neighbouring countries." |
 | Q23 | When did the Northline open, and how long is the line? | missing: rail-km |
 | Q25 | What share of lithium batteries is recycled in Taruvia, and what is the government's target? | missing: recycle-50 |
 | Q28 | What did the study of diabetes patients find about video visits, and which patients used them less? | missing: tele-study |
@@ -70,11 +68,11 @@ Mistakes of `cross-encoder/nli-deberta-v3-small`:
 | Q35 | How successful is the Northline compared with expectations, in passengers, cost and schedule? | missing: rail-forecast, rail-budget |
 | Q36 | What is known about the environmental problems of lithium in Taruvia, from mining to recycling? | missing: fine, fine-used |
 | Q38 | How is the national telehealth programme funded, how much is it used and does it work as well as visits in person? | missing: tele-640, tele-study |
-| Q41 | How much lithium did the Kestrel mine produce in 2024? | 1 wrong citations; conflict not pointed out; reports a conflict that does not exist: "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said." against "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water. The mine used 3.1 million cubic metres in 2023, while its permit allows 2.4 million cubic metres a year." |
+| Q41 | How much lithium did the Kestrel mine produce in 2024? | conflict not pointed out |
 | Q43 | What is planned for the Voltari factory in Dorsal, including the opening year and the number of jobs? | missing: dorsal-jobs |
-| Q44 | Describe the Kestrel lithium mine: its owner and its output in 2024. | conflict not pointed out; reports a conflict that does not exist: "The Kestrel mine produced 14,000 tonnes of lithium in 2024, its owner Terrane Resources said." against "The environment agency fined Terrane Resources 2.5 million tarins in June 2024 because the Kestrel mine used too much water. The mine used 3.1 million cubic metres in 2023, while its permit allows 2.4 million cubic metres a year." |
+| Q44 | Describe the Kestrel lithium mine: its owner and its output in 2024. | conflict not pointed out |
 | Q45 | How many electric cars did Taruvia export to Japan in 2024? | answered, but the sources do not say |
-| Q46 | What is the salary of Voltari's chief executive? | answered, but the sources do not say; reports a conflict that does not exist: "The council sold the land to Voltari for 7 million tarins." against "Taruvia's first battery plant is being built in Henna Valley by Volta-Cell, a joint venture of Voltari and Terrane Resources. The battery plant costs 640 million tarins." |
+| Q46 | What is the salary of Voltari's chief executive? | answered, but the sources do not say |
 | Q47 | Which airline carries the most passengers in Taruvia? | answered, but the sources do not say |
 | Q48 | How many hospitals does Taruvia have? | answered, but the sources do not say |
 | Q49 | What was the inflation rate in Taruvia in 2024? | answered, but the sources do not say |
